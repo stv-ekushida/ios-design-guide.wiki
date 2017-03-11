@@ -1,0 +1,298 @@
+# 1.導入
+## ⅰ.ヒューマンインタフェースガイドライン
+AppleがiOSアプリ開発者向けに公開しているガイドライン
+
+[・HIG](https://developer.apple.com/ios/human-interface-guidelines/overview/design-principles/)
+
+## ⅱ.プロジェクトのセットアップ
+### ストーリーボード(Storyboard)
+#### ①UIは、ストーリーボードを利用する。
+　UIとロジックを切り離し、ソースコードはロジックに専念するため
+
+#### ②ストーリーボードは、1画面1ファイル作成する。
+　ストーリーボードは、複雑なXML形式のため、バージョン管理で競合が発生しやすい。
+　そのため、競合の発生頻度を減らすために、1画面1ファイル作成する。
+　なお、ストーリーボード名、storyboard identifierは、クラス名と同名とする。
+
+例）
+    ├─ SampleViewController.swift
+    ├─ SampleViewController.storyboard
+
+```swift:SampleViewController.swift
+class SampleViewController: UIViewController {
+
+	    // storyboard identifierは、クラス名と同名
+	    static var identifier: String {
+	        get {
+	            return String(describing: self)
+	        }
+	    }
+    }
+}
+```
+
+### ファイル管理
+####①.gitignore を用意する。
+　不要なファイル（ユーザ設定や一時ファイル）をリポジトリに保存されないようにする。
+
+[・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore)
+[・objc-gitignore](https://github.com/github/gitignore/blob/master/Objective-C.gitignore)
+
+####②ブランチ
+[git-flow](http://nvie.com/posts/a-successful-git-branching-model/)モデルに準拠する。
+
+####③コメント
+gitのコメントは、変更種別、変更内容および、Issue/Backlog番号が分かるように入力する。
+
+| 変更種別 | 説明 |
+|---|---|
+|バグ修正|Fix + [修正内容] + (Issue番号)|
+|機能追加|Add + [追加内容] + (Issue番号)|
+|機能変更|Update + [変更内容] + (Issue番号)|
+|ファイル削除|Remove + [削除ファイル] + (Issue番号)|
+|リネーム|[以前の名前] to [現在の名前] + (Issue番号)|
+
+### ライブラリ管理
+ライブラリは、Cocoa Podsまたは、Carthageを利用する。
+どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
+
+#### ①Cocoa Pods
+##### インストール方法
+
+```
+sudo gem install cocoapods
+```
+
+##### PodFileの導入
+プロジェクトのフォルダへ移動して、以下を実行する
+実行後、Podfileが自動生成される。
+
+```
+pod init
+```
+
+##### 各種ライブラリのインストール
+Podfileにライブラリを追加し、下記を実行する。
+ライブラリのインストール後、`.xcproject` の代わりに `.xcworkspace` ファイルを開く必要がある。
+
+```
+pod install
+```
+
+##### 各種ライブラリの更新
+
+```
+pod update
+```
+
+※なお、プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、
+Bundlerを利用すること。
+
+##### ライブラリバージョンの指定
+Podfileに追加したライブラリは、バージョンを指定すること。
+
+```Podfile
+target '<Your Target Name>' do
+    pod 'Alamofire', '4.4'
+end
+
+```
+
+#### ②Carthage
+
+##### インストール
+
+```
+brew install carthage
+```
+
+##### ビルド
+
+```
+carthage update --platform iOS
+```
+
+##### RunScriptの設定
+/usr/local/bin/carthage copy-frameworks
+
+###### InputFile
+$(SRCROOT)/Carthage/Build/iOS/XXXX
+
+## ⅲ.プロジェクトの構成
+MVCにより下記のようなディレクトリ構成を維持する。
+
+    ├─ Models
+    ├─ Views
+    ├─ Controllers 
+    ├─ Utils
+    ├─ Helpers
+    ├─ Others
+
+XCodeと実際のディレクトリ構成に差がでないように、
+「synx」コマンドで同一ディレクトリ構成を保つ。
+
+#### インストール方法
+
+```
+gem install synx
+```
+
+#### 使い方
+
+```
+synx <プロジェクト名>.xcproject
+```
+ 
+###①  ローカライゼーション
+ユーザが画面を通して目にする文字列は、`localizable.strings` に定義する。
+
+###② 定数
+定数のスコープは限りなく狭くする。
+クラス内のみで利用する場合は、クラス内で定義すること。
+
+アプリ全体で利用する定数は、`Constants.swift` ファイルで定義された構造体を使用する。
+
+###③ ライブラリ
+#### AFNetworking / Alamofire
+ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
+
+[・AFNetworking](https://github.com/AFNetworking/AFNetworking)
+[・Alamofire](https://github.com/Alamofire/Alamofire)
+
+#### Mantle / ObjectMapper
+JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用する。
+
+[・Mantle](https://github.com/Mantle/Mantle)
+[・ObjectMapper](https://github.com/Hearst-DD/ObjectMapper)
+
+#### Realm/FMDB
+データベースは、Realmまたは、FMDBを利用する。
+
+[・Realm](https://github.com/realm/realm-cocoa)
+[・FMDB](https://github.com/ccgus/fmdb)
+
+#### SDWebImage/Kingfisher
+ネットワークからの画像取得ライブラリは、SDWebImageまたはKingfisherを利用する。
+
+[・SDWebImage](https://github.com/rs/SDWebImage)
+[・Kingfisher](https://github.com/onevcat/Kingfisher)
+
+###④ ユニットテスト
+
+#### ディレクトリ構成
+ディレクトリは、プロダクトコードのディレクトリ構成と合わせる。
+
+#### 可読性
+Four Phase Testに準拠する。
+
+|No.| フェーズ | 説明 |
+|---|---|---|
+|1.|Setup | 前処理 |
+|2.|Exercise | 実行 |
+|3.|Verify | 検証 |
+|4.|TearDown | 後処理 |
+
+# 2.アーキテクチャ
+## ⅰ.Model-View-Controller(MVC)
+Appleのアーキテクチャ(MVC)
+
+ https://developer.apple.com/library/content/documentation/General/Conceptual/DevPedia-CocoaCore/MVC.html
+
+## ⅱ.Model-View-ViewModel(MVVM)
+ https://www.objc.io/issues/13-architecture/mvvm/
+
+    ├─ Models
+    ├─ ViewModels
+    ├─ Views
+    ├─ Controllers 
+
+## ⅲ.The Clean Architecture 
+ http://blog.tai2.net/the_clean_architecture.html
+
+    ├─ Data
+    ├─ Domain
+    ├─ Presentation 
+    ├─ Util
+ 
+## ⅳ.イベントパターン
+
+| パターン | 説明 |
+|---|---|
+|デリゲーション|1対1の関係で値を返したいときに利用する。|
+|クロージャー/<br>ブロック|1対1の関係で値を返したいときに利用する <BR>関連するコードを近づけて結合させたいときに利用する。|
+|通知センター|1対多の関係でオブジェクトが複数のオブザーバーに対してイベントを発行するときに利用する。|
+|KVO|1対多の関係で監視されたキーに対して明示的にイベントを発生するときに利用する。|
+
+#3. コーディングスタイル
+
+## ⅰ.ネーミング
+Apple の [Objective-C のためのコーディングガイドライン][cocoa-coding-guidelines] と
+ [Swift のための API 設計ガイドライン][swift-api-design-guidelines] を厳守する。
+
+[・cocoa-coding-guidelines]( https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
+[・swift-api-design-guidelines](https://swift.org/documentation/api-design-guidelines/)
+
+## ⅱ.コーディング規約
+弊社の[Swiftコーディング規約]と[Objective-C コーディング規約]に準拠する。
+
+[・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)
+[・Objective-C コーディング規約](https://github.com/SmartTechVentures/Objective-C-style-guide)
+
+#4. セキュリティ
+
+## ⅰ.データ・ストレージ
+ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、
+NSUserDefaultsやCoreData等に保存してはいけない。
+このような慎重に扱うべくデータは、キーチェーンを利用する。(SSKeychain)
+
+## ⅱ.ネットワーク
+通信の内容が暗号化されるHTTPS接続の利用する。
+
+## ⅲ.ログ
+アプリを公開する前に、適切なログレベルを設定する。
+プロダクトビルドでは、ログを表示しないうようにする。
+
+## ⅳ.UI
+パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるためみ、
+secureTextEntryをtrueにしておく。
+
+# 5.ビルド
+
+## ⅰ.スキーム
+スキームに推奨される命名規則は、MyApp[テスト環境]とする。
+
+例)
+    ├─ MyApp[Development]
+    ├─ MyApp[Staging]
+    ├─ MyApp[AppStore]
+
+
+# 6.ツール
+
+## ⅰ. Charles
+https通信をキャプチャするツールです。
+
+https://www.charlesproxy.com/download/latest-release/
+
+## ⅱ. Deploygate
+デプロイするツールです。
+
+https://deploygate.com/dashboard?locale=ja
+
+## ⅲ. DB Browser For SQLite
+SQLite管理ツールです。
+
+http://sqlitebrowser.org/
+
+## ⅳ. Doxygen
+ドキュメント自動生成ツールです。
+Objective-Cのみに対応しています。
+Swiftには対応していません。
+
+http://www.doxygen.jp/
+
+## ⅴ.simpholders
+アプリ管理ツールです。
+アプリ内に保存したDBのパスを取得するときに便利です。
+
+https://simpholders.com/
