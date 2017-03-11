@@ -15,6 +15,7 @@ AppleがiOSアプリ開発者向けに公開しているガイドライン
 　なお、ストーリーボード名、storyboard identifierは、クラス名と同名とする。
 
 例）
+
     ├─ SampleViewController.swift
     ├─ SampleViewController.storyboard
 
