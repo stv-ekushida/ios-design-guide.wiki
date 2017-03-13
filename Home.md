@@ -87,7 +87,7 @@ pod install
 pod update
 ```
 
-※なお、プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、
+※なお、プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、<br>
 Bundlerを利用すること。
 
 ##### ライブラリバージョンの指定
