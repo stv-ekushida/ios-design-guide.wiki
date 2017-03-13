@@ -36,7 +36,7 @@ class SampleViewController: UIViewController {
 ####①.gitignore を用意する。
 　不要なファイル（ユーザ設定や一時ファイル）をリポジトリに保存されないようにする。
 
-[・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore)
+[・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore) <br>
 [・objc-gitignore](https://github.com/github/gitignore/blob/master/Objective-C.gitignore)
 
 ####②ブランチ
@@ -54,7 +54,7 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 |リネーム|[以前の名前] to [現在の名前] + (Issue番号)|
 
 ### ライブラリ管理
-ライブラリは、Cocoa Podsまたは、Carthageを利用する。
+ライブラリは、Cocoa Podsまたは、Carthageを利用する。<br>
 どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
 
 #### ①Cocoa Pods
@@ -65,7 +65,7 @@ sudo gem install cocoapods
 ```
 
 ##### PodFileの導入
-プロジェクトのフォルダへ移動して、以下を実行する
+プロジェクトのフォルダへ移動して、以下を実行する。<br>
 実行後、Podfileが自動生成される。
 
 ```
@@ -73,7 +73,7 @@ pod init
 ```
 
 ##### 各種ライブラリのインストール
-Podfileにライブラリを追加し、下記を実行する。
+Podfileにライブラリを追加し、下記を実行する。<br>
 ライブラリのインストール後、`.xcproject` の代わりに `.xcworkspace` ファイルを開く必要がある。
 
 ```
@@ -129,7 +129,7 @@ MVCにより下記のようなディレクトリ構成を維持する。
     ├─ Helpers
     ├─ Others
 
-XCodeと実際のディレクトリ構成に差がでないように、
+XCodeと実際のディレクトリ構成に差がでないように、<br>
 「synx」コマンドで同一ディレクトリ構成を保つ。
 
 #### インストール方法
@@ -157,25 +157,25 @@ synx <プロジェクト名>.xcproject
 #### AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
 
-[・AFNetworking](https://github.com/AFNetworking/AFNetworking)
+[・AFNetworking](https://github.com/AFNetworking/AFNetworking)<br>
 [・Alamofire](https://github.com/Alamofire/Alamofire)
 
 #### Mantle / ObjectMapper
 JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用する。
 
-[・Mantle](https://github.com/Mantle/Mantle)
+[・Mantle](https://github.com/Mantle/Mantle)<br>
 [・ObjectMapper](https://github.com/Hearst-DD/ObjectMapper)
 
 #### Realm/FMDB
 データベースは、Realmまたは、FMDBを利用する。
 
-[・Realm](https://github.com/realm/realm-cocoa)
+[・Realm](https://github.com/realm/realm-cocoa)<br>
 [・FMDB](https://github.com/ccgus/fmdb)
 
 #### SDWebImage/Kingfisher
 ネットワークからの画像取得ライブラリは、SDWebImageまたはKingfisherを利用する。
 
-[・SDWebImage](https://github.com/rs/SDWebImage)
+[・SDWebImage](https://github.com/rs/SDWebImage)<br>
 [・Kingfisher](https://github.com/onevcat/Kingfisher)
 
 ###④ ユニットテスト
@@ -227,34 +227,34 @@ Appleのアーキテクチャ(MVC)
 #3. コーディングスタイル
 
 ## ⅰ.ネーミング
-Apple の [Objective-C のためのコーディングガイドライン][cocoa-coding-guidelines] と
+Apple の [Objective-C のためのコーディングガイドライン][cocoa-coding-guidelines] と<br>
  [Swift のための API 設計ガイドライン][swift-api-design-guidelines] を厳守する。
 
-[・cocoa-coding-guidelines]( https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
+[・cocoa-coding-guidelines]( https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)<br>
 [・swift-api-design-guidelines](https://swift.org/documentation/api-design-guidelines/)
 
 ## ⅱ.コーディング規約
 弊社の[Swiftコーディング規約]と[Objective-C コーディング規約]に準拠する。
 
-[・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)
+[・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)<br>
 [・Objective-C コーディング規約](https://github.com/SmartTechVentures/Objective-C-style-guide)
 
 #4. セキュリティ
 
 ## ⅰ.データ・ストレージ
-ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、
-NSUserDefaultsやCoreData等に保存してはいけない。
+ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、<br>
+NSUserDefaultsやCoreData等に保存してはいけない。<br>
 このような慎重に扱うべくデータは、キーチェーンを利用する。(SSKeychain)
 
 ## ⅱ.ネットワーク
 通信の内容が暗号化されるHTTPS接続の利用する。
 
 ## ⅲ.ログ
-アプリを公開する前に、適切なログレベルを設定する。
+アプリを公開する前に、適切なログレベルを設定する。<br>
 プロダクトビルドでは、ログを表示しないうようにする。
 
 ## ⅳ.UI
-パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるためみ、
+パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるため、<br>
 secureTextEntryをtrueにしておく。
 
 # 5.ビルド
@@ -286,14 +286,14 @@ SQLite管理ツールです。
 http://sqlitebrowser.org/
 
 ## ⅳ. Doxygen
-ドキュメント自動生成ツールです。
-Objective-Cのみに対応しています。
+ドキュメント自動生成ツールです。<br>
+Objective-Cのみに対応しています。<br>
 Swiftには対応していません。
 
 http://www.doxygen.jp/
 
 ## ⅴ.simpholders
-アプリ管理ツールです。
+アプリ管理ツールです。<br>
 アプリ内に保存したDBのパスを取得するときに便利です。
 
 https://simpholders.com/
