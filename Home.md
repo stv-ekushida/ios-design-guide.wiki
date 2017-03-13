@@ -99,6 +99,33 @@ pod update
 ※なお、プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、<br>
 Bundlerを利用すること。
 
+##### Bundler
+###### インストール
+
+```
+sudo gem install bundler
+```
+
+###### 初期化
+
+```
+cd  <プロジェクト名>.codeproj
+bundle init
+```
+
+###### Gemの編集
+
+```
+source "https://rubygems.org"
+gem 'cocoapods', '0.39.0'
+```
+
+###### CocoaPods のインストール
+bundle install --path vendor/bundle
+
+###### Pod Update
+bundle exec pod update
+
 ##### ライブラリバージョンの指定
 Podfileに追加したライブラリは、バージョンを指定すること。
 
