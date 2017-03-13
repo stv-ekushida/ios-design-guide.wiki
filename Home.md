@@ -166,21 +166,6 @@ synx <プロジェクト名>.xcproject
 
 アプリ全体で利用する定数は、`Constants.swift` ファイルで定義された構造体を使用する。
 
-###③ ユニットテスト
-
-#### ディレクトリ構成
-ディレクトリは、プロダクトコードのディレクトリ構成と合わせる。
-
-#### 可読性
-Four Phase Testに準拠する。
-
-|No.| フェーズ | 説明 |
-|---|---|---|
-|1.|Setup | 前処理 |
-|2.|Exercise | 実行 |
-|3.|Verify | 検証 |
-|4.|TearDown | 後処理 |
-
 # 3. ライブラリ
 ## AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
