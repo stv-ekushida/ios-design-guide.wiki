@@ -74,7 +74,8 @@ pod init
 
 ##### 各種ライブラリのインストール
 Podfileにライブラリを追加し、下記を実行する。<br>
-ライブラリのインストール後、`.xcproject` の代わりに `.xcworkspace` ファイルを開く必要がある。
+ライブラリのインストール後、`.xcproject` の代わりに<br>
+ `.xcworkspace` ファイルを開く必要がある。
 
 ```
 pod install
@@ -93,10 +94,12 @@ Bundlerを利用すること。
 Podfileに追加したライブラリは、バージョンを指定すること。
 
 ```Podfile
-target '<Your Target Name>' do
-    pod 'Alamofire', '4.4'
-end
+platform :ios, '9.0'
+use_frameworks!
 
+target 'Sample' do
+pod 'Alamofire', '4.4'
+end
 ```
 
 #### ②Carthage
