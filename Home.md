@@ -119,7 +119,7 @@ carthage update --platform iOS
 ##### RunScriptの設定
 /usr/local/bin/carthage copy-frameworks
 
-###### InputFile
+##### InputFile
 $(SRCROOT)/Carthage/Build/iOS/XXXX
 
 ## ⅲ.プロジェクトの構成
