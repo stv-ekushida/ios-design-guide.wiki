@@ -5,7 +5,8 @@
 4. [コーディングスタイル](#section4)
 5. [セキュリティ](#section5)
 6. [ビルド](#section6)
-7. [ツール](#section7)
+7. [解析](#section7)
+8. [ツール](#section8)
 
 #<a name="section1"> 1.導入
 ## ⅰ.ヒューマンインタフェースガイドライン
@@ -252,7 +253,7 @@ Appleのアーキテクチャ(MVC)
 | パターン | 説明 |
 |---|---|
 |デリゲーション|1対1の関係で値を返したいときに利用する。|
-|クロージャー/<br>ブロック|1対1の関係で値を返したいときに利用する <BR>関連するコードを近づけて結合させたいときに利用する。|
+|クロージャー/<br>ブロック|1対1の関係で値を返したいときに利用する。 <BR>関連するコードを近づけて結合させたいときに利用する。|
 |通知センター|1対多の関係でオブジェクトが複数のオブザーバーに対してイベントを発行するときに利用する。|
 |KVO|1対多の関係で監視されたキーに対して明示的にイベントを発生するときに利用する。|
 
@@ -299,8 +300,20 @@ secureTextEntryをtrueにしておく。
     ├─ MyApp[Staging]
     ├─ MyApp[AppStore]
 
+#<a name="section7">7. 解析
 
-#<a name="section7">7. ツール
+## ⅰ. クラッシュログ
+クラッシュログにアクセスするために、Fabric(Crashlytics)を利用すること。
+
+[・Fabric](https://get.fabric.io/)
+
+## ⅱ. アナリティクス
+アプリのアクセス解析のために、Google Analyticsまたは、Firebaseを利用すること。
+
+[・Google Analytics](https://www.google.com/intl/ja_jp/analytics/)<br>
+[・Firebase](https://firebase.google.com/?hl=ja)
+
+#<a name="section8">8. ツール
 
 ## ⅰ. Charles
 https通信をキャプチャするツールです。
