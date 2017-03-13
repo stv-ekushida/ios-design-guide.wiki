@@ -130,6 +130,7 @@ MVCにより下記のようなディレクトリ構成を維持する。
     ├─ Controllers 
     ├─ Utils
     ├─ Helpers
+    ├─ Extensions
     ├─ Others
 
 XCodeと実際のディレクトリ構成に差がでないように、<br>
