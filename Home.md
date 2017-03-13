@@ -219,6 +219,8 @@ JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用す�
 [・Kingfisher](https://github.com/onevcat/Kingfisher)
 
 #<a name="section3"> 3. アーキテクチャ
+アーキテクチャの選定は、チーム規模やメンバーのスキルセットによって判断すること。
+
 ## ⅰ.Model-View-Controller(MVC)
 Appleのアーキテクチャ(MVC)
 
