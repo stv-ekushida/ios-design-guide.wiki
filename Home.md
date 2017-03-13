@@ -1,7 +1,7 @@
 # 目次
 1. 導入
 2. ライブラリ
-3. アーキテクチャ
+3. [アーキテクチャ](#section3)
 4. コーディングスタイル
 5. セキュリティ
 6. ビルド
@@ -218,7 +218,7 @@ JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用す�
 [・SDWebImage](https://github.com/rs/SDWebImage)<br>
 [・Kingfisher](https://github.com/onevcat/Kingfisher)
 
-#3.アーキテクチャ
+#<a name="section3"> 3. アーキテクチャ
 ## ⅰ.Model-View-Controller(MVC)
 Appleのアーキテクチャ(MVC)
 
