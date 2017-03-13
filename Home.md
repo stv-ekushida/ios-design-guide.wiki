@@ -14,7 +14,7 @@ AppleがiOSアプリ開発者向けに公開しているガイドライン
 　そのため、競合の発生頻度を減らすために、1画面1ファイル作成する。<BR>
 　なお、ストーリーボード名、storyboard identifierは、クラス名と同名とする。
 
-例）
+例）Swiftの場合
 
     ├─ SampleViewController.swift
     ├─ SampleViewController.storyboard
