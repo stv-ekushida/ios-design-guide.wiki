@@ -120,7 +120,7 @@ carthage update --platform iOS
 /usr/local/bin/carthage copy-frameworks
 
 ##### InputFile
-$(SRCROOT)/Carthage/Build/iOS/XXXX
+$(SRCROOT)/Carthage/Build/iOS/<ライブラリ名>
 
 ## ⅲ.プロジェクトの構成
 MVCにより下記のようなディレクトリ構成を維持する。
