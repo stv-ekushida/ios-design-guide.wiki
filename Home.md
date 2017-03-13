@@ -1,10 +1,11 @@
 # 目次
 1. 導入
-2. アーキテクチャ
-3. コーディングスタイル
-4. セキュリティ
-5. ビルド
-6. ツール
+2. ライブラリ
+3. アーキテクチャ
+4. コーディングスタイル
+5. セキュリティ
+6. ビルド
+7. ツール
 
 # 1.導入
 ## ⅰ.ヒューマンインタフェースガイドライン
@@ -165,32 +166,7 @@ synx <プロジェクト名>.xcproject
 
 アプリ全体で利用する定数は、`Constants.swift` ファイルで定義された構造体を使用する。
 
-###③ ライブラリ
-#### AFNetworking / Alamofire
-ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
-
-[・AFNetworking](https://github.com/AFNetworking/AFNetworking)<br>
-[・Alamofire](https://github.com/Alamofire/Alamofire)
-
-#### Mantle / ObjectMapper
-JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用する。
-
-[・Mantle](https://github.com/Mantle/Mantle)<br>
-[・ObjectMapper](https://github.com/Hearst-DD/ObjectMapper)
-
-#### Realm/FMDB
-データベースは、Realmまたは、FMDBを利用する。
-
-[・Realm](https://github.com/realm/realm-cocoa)<br>
-[・FMDB](https://github.com/ccgus/fmdb)
-
-#### SDWebImage/Kingfisher
-ネットワークからの画像取得ライブラリは、SDWebImageまたはKingfisherを利用する。
-
-[・SDWebImage](https://github.com/rs/SDWebImage)<br>
-[・Kingfisher](https://github.com/onevcat/Kingfisher)
-
-###④ ユニットテスト
+###③ ユニットテスト
 
 #### ディレクトリ構成
 ディレクトリは、プロダクトコードのディレクトリ構成と合わせる。
@@ -205,7 +181,32 @@ Four Phase Testに準拠する。
 |3.|Verify | 検証 |
 |4.|TearDown | 後処理 |
 
-#2.アーキテクチャ
+# 3. ライブラリ
+## AFNetworking / Alamofire
+ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
+
+[・AFNetworking](https://github.com/AFNetworking/AFNetworking)<br>
+[・Alamofire](https://github.com/Alamofire/Alamofire)
+
+## Mantle / ObjectMapper
+JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用する。
+
+[・Mantle](https://github.com/Mantle/Mantle)<br>
+[・ObjectMapper](https://github.com/Hearst-DD/ObjectMapper)
+
+## Realm/FMDB
+データベースは、Realmまたは、FMDBを利用する。
+
+[・Realm](https://github.com/realm/realm-cocoa)<br>
+[・FMDB](https://github.com/ccgus/fmdb)
+
+## SDWebImage/Kingfisher
+ネットワークからの画像取得ライブラリは、SDWebImageまたはKingfisherを利用する。
+
+[・SDWebImage](https://github.com/rs/SDWebImage)<br>
+[・Kingfisher](https://github.com/onevcat/Kingfisher)
+
+#3.アーキテクチャ
 ## ⅰ.Model-View-Controller(MVC)
 Appleのアーキテクチャ(MVC)
 
@@ -236,7 +237,7 @@ Appleのアーキテクチャ(MVC)
 |通知センター|1対多の関係でオブジェクトが複数のオブザーバーに対してイベントを発行するときに利用する。|
 |KVO|1対多の関係で監視されたキーに対して明示的にイベントを発生するときに利用する。|
 
-#3. コーディングスタイル
+#4. コーディングスタイル
 
 ## ⅰ.ネーミング
 Apple の [Objective-C のためのコーディングガイドライン][cocoa-coding-guidelines] と<br>
@@ -251,7 +252,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 [・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)<br>
 [・Objective-C コーディング規約](https://github.com/SmartTechVentures/Objective-C-style-guide)
 
-#4. セキュリティ
+#5. セキュリティ
 
 ## ⅰ.データ・ストレージ
 ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、<br>
@@ -269,7 +270,7 @@ NSUserDefaultsやCoreData等に保存してはいけない。<br>
 パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるため、<br>
 secureTextEntryをtrueにしておく。
 
-# 5. ビルド
+#6. ビルド
 
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
@@ -280,7 +281,7 @@ secureTextEntryをtrueにしておく。
     ├─ MyApp[AppStore]
 
 
-# 6. ツール
+#7. ツール
 
 ## ⅰ. Charles
 https通信をキャプチャするツールです。
