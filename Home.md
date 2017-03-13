@@ -296,6 +296,7 @@ secureTextEntryをtrueにしておく。
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
 
 例)
+
     ├─ MyApp[Development]
     ├─ MyApp[Staging]
     ├─ MyApp[AppStore]
