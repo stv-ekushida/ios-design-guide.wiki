@@ -193,6 +193,11 @@ synx <プロジェクト名>.xcproject
 
 アプリ全体で利用する定数は、`Constants.swift` ファイルで定義された構造体を使用する。
 
+### ③ アセット
+アイコンや起動画面等の画像は、Asset Catalog（.xcassets）で管理すること。<br>
+画像ファイルの追加・削除・修正を行ってもプロジェクトファイル（.pbxproj）は変更されないため、<br>
+gitでのコンフリクトを避けることができる。
+
 #<a name="section2"> 2. ライブラリ
 ## ⅰ.AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
