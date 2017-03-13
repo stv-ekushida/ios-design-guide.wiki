@@ -205,7 +205,7 @@ Four Phase Testに準拠する。
 |3.|Verify | 検証 |
 |4.|TearDown | 後処理 |
 
-# <a name="2.アーキテクチャ"></a>
+<a name="#2.アーキテクチャ"></a>
 ## ⅰ.Model-View-Controller(MVC)
 Appleのアーキテクチャ(MVC)
 
