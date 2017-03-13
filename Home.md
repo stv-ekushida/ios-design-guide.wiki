@@ -14,11 +14,11 @@ AppleがiOSアプリ開発者向けに公開しているガイドラインに準
 [・HIG](https://developer.apple.com/ios/human-interface-guidelines/overview/design-principles/)
 
 ## ⅱ.プロジェクトのセットアップ
-### ストーリーボード(Storyboard)
-#### ①UIは、ストーリーボードを利用する。
+### ①ストーリーボード(Storyboard)
+#### 1)UIは、ストーリーボードを利用する。
 　UIとロジックを切り離し、ソースコードはロジックに専念するため
 
-#### ②ストーリーボードは、1画面1ファイル作成する。
+#### 2)ストーリーボードは、1画面1ファイル作成する。
 　ストーリーボードは、複雑なXML形式のため、バージョン管理で競合が発生しやすい。<BR>
 　そのため、競合の発生頻度を減らすために、1画面1ファイル作成する。<BR>
 　なお、ストーリーボード名、storyboard identifierは、クラス名と同名とする。
@@ -41,17 +41,17 @@ class SampleViewController: UIViewController {
 }
 ```
 
-### ファイル管理
-####①.gitignore を用意する。
+### ②ファイル管理
+#### 1).gitignore を用意する。
 　不要なファイル（ユーザ設定や一時ファイル）をリポジトリに保存されないようにする。
 
 [・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore) <br>
 [・objc-gitignore](https://github.com/github/gitignore/blob/master/Objective-C.gitignore)
 
-####②ブランチ
+#### 2)ブランチ
 [git-flow](http://nvie.com/posts/a-successful-git-branching-model/)モデルに準拠する。
 
-####③コメント
+#### 3) コメント
 gitのコメントは、変更種別、変更内容および、Issue/Backlog番号が分かるように入力する。
 
 | 変更種別 | 説明 |
@@ -62,11 +62,11 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 |ファイル削除|Remove + [削除ファイル] + (Issue番号)|
 |リネーム|[以前の名前] to [現在の名前] + (Issue番号)|
 
-### ライブラリ管理
+### ③ライブラリ管理
 ライブラリは、Cocoa Podsまたは、Carthageを利用する。<br>
 どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
 
-#### ①Cocoa Pods
+#### 1) Cocoa Pods
 ##### インストール方法
 
 ```
@@ -138,7 +138,7 @@ pod 'Alamofire', '4.4'
 end
 ```
 
-#### ②Carthage
+#### 2) Carthage
 
 ##### インストール
 
@@ -184,10 +184,10 @@ gem install synx
 synx <プロジェクト名>.xcproject
 ```
  
-###①  ローカライゼーション
+### ① ローカライゼーション
 ユーザが画面を通して目にする文字列は、`localizable.strings` に定義する。
 
-###② 定数
+### ② 定数
 定数のスコープは限りなく狭くする。<br>
 クラス内のみで利用する場合は、クラス内で定義すること。
 
