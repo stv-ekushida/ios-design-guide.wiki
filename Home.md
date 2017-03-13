@@ -194,25 +194,25 @@ synx <プロジェクト名>.xcproject
 アプリ全体で利用する定数は、`Constants.swift` ファイルで定義された構造体を使用する。
 
 # 3. ライブラリ
-## AFNetworking / Alamofire
+## ⅰ.AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
 
 [・AFNetworking](https://github.com/AFNetworking/AFNetworking)<br>
 [・Alamofire](https://github.com/Alamofire/Alamofire)
 
-## Mantle / ObjectMapper
+## ⅱ.Mantle / ObjectMapper
 JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用する。
 
 [・Mantle](https://github.com/Mantle/Mantle)<br>
 [・ObjectMapper](https://github.com/Hearst-DD/ObjectMapper)
 
-## Realm/FMDB
+## ⅲ.Realm/FMDB
 データベースは、Realmまたは、FMDBを利用する。
 
 [・Realm](https://github.com/realm/realm-cocoa)<br>
 [・FMDB](https://github.com/ccgus/fmdb)
 
-## SDWebImage/Kingfisher
+## ⅳ.SDWebImage/Kingfisher
 ネットワークからの画像取得ライブラリは、SDWebImageまたはKingfisherを利用する。
 
 [・SDWebImage](https://github.com/rs/SDWebImage)<br>
