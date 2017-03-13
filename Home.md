@@ -1,6 +1,6 @@
 # 1.導入
 ## ⅰ.ヒューマンインタフェースガイドライン
-AppleがiOSアプリ開発者向けに公開しているガイドライン
+AppleがiOSアプリ開発者向けに公開しているガイドラインに準拠する。
 
 [・HIG](https://developer.apple.com/ios/human-interface-guidelines/overview/design-principles/)
 
