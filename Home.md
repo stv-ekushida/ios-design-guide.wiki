@@ -14,8 +14,8 @@ AppleがiOSアプリ開発者向けに公開しているガイドラインに準
 [・HIG](https://developer.apple.com/ios/human-interface-guidelines/overview/design-principles/)
 
 ## ⅱ.プロジェクトのセットアップ
-### ①ストーリーボード(Storyboard)
-#### 1)UIは、ストーリーボードを利用する。
+### ①UIについて
+#### 1)UIは、ストーリーボード(Storyboard)を利用すること。
 　UIとロジックを切り離し、ソースコードはロジックに専念するため
 
 #### 2)ストーリーボードは、1画面1ファイル作成する。
