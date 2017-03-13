@@ -1,13 +1,13 @@
 # 目次
-1. 導入
-2. ライブラリ
+1. [導入](#section1)
+2. [ライブラリ](#section2)
 3. [アーキテクチャ](#section3)
-4. コーディングスタイル
-5. セキュリティ
-6. ビルド
-7. ツール
+4. [コーディングスタイル](#section4)
+5. [セキュリティ](#section5)
+6. [ビルド](#section6)
+7. [ツール](#section7)
 
-# 1.導入
+#<a name="section1"> 1.導入
 ## ⅰ.ヒューマンインタフェースガイドライン
 AppleがiOSアプリ開発者向けに公開しているガイドラインに準拠する。
 
@@ -113,7 +113,7 @@ cd  <プロジェクト名>.codeproj
 bundle init
 ```
 
-###### Gemの編集
+###### Gemfileの編集
 
 ```
 source "https://rubygems.org"
@@ -193,7 +193,7 @@ synx <プロジェクト名>.xcproject
 
 アプリ全体で利用する定数は、`Constants.swift` ファイルで定義された構造体を使用する。
 
-# 3. ライブラリ
+#<a name="section2"> 2. ライブラリ
 ## ⅰ.AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
 
@@ -249,7 +249,7 @@ Appleのアーキテクチャ(MVC)
 |通知センター|1対多の関係でオブジェクトが複数のオブザーバーに対してイベントを発行するときに利用する。|
 |KVO|1対多の関係で監視されたキーに対して明示的にイベントを発生するときに利用する。|
 
-#4. コーディングスタイル
+#<a name="section4">4. コーディングスタイル
 
 ## ⅰ.ネーミング
 Apple の [Objective-C のためのコーディングガイドライン][cocoa-coding-guidelines] と<br>
@@ -264,7 +264,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 [・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)<br>
 [・Objective-C コーディング規約](https://github.com/SmartTechVentures/Objective-C-style-guide)
 
-#5. セキュリティ
+#<a name="section5">5. セキュリティ
 
 ## ⅰ.データ・ストレージ
 ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、<br>
@@ -282,7 +282,7 @@ NSUserDefaultsやCoreData等に保存してはいけない。<br>
 パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるため、<br>
 secureTextEntryをtrueにしておく。
 
-#6. ビルド
+#<a name="section6">6. ビルド
 
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
@@ -293,7 +293,7 @@ secureTextEntryをtrueにしておく。
     ├─ MyApp[AppStore]
 
 
-#7. ツール
+#<a name="section7">7. ツール
 
 ## ⅰ. Charles
 https通信をキャプチャするツールです。
