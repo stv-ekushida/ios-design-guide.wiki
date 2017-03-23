@@ -325,9 +325,9 @@ plugin 'cocoapods-keys', {
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
 
-| テスト環境 | マクロ名 |
+| テスト環境 | スキーム名 |
 |---|---|
-|開発環境|MyApp[Development |
+|開発環境|MyApp[Development] |
 |ステージング環境|MyApp[Staging] |
 |本番環境|MyApp[AppStore] |
 
