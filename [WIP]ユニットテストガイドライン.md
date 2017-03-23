@@ -109,6 +109,33 @@ testFetch_200OK_whenKeywordForTokyo
 |Verify|検証|
 |TearDown|後処理 |
 
+```
+import XCTest
+@testable import SampleProject
+
+class PhotoSearchAPITests: XCTestCase {
+
+    override func setUp() {
+        super.setUp()
+
+        // 1. Setup（クラス内共通）
+    }
+
+    override func tearDown() {
+        super.tearDown()
+        // 4. TearDown（クラス内共通）
+    }
+
+    func testFetch_200OK_whenKeywordForTokyo() {
+
+        // 1.1. Setup
+        // 2. Exercise
+        // 3. Verify
+        // 4.1. TearDown
+    }
+
+```
+
 # <a name="section9"> 9.基本略語			
 
 | 用語 | 説明 |
