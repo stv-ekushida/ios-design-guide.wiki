@@ -1,7 +1,8 @@
 # 目次
-・[1.目的](#section1)
-・[2.方針](#section2)
-・[3.テストクラスの構成](#section3)
+・[1.目的](#section1)<br>
+・[2.方針](#section2)<br>
+・[3.テストクラスの構成](#section3)<br>
+
 
 # <a name="section1"> 1.目的
 ソフトウエアの品質を高めることを目的とする。<br><br>
