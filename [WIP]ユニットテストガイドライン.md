@@ -3,7 +3,8 @@
 ・[2.方針](#section2)<br>
 ・[3.ディレクトリの構成](#section3)<br>
 ・[4.命名規則](#section4)<br>
-・[5.テストメソッドの構成](#section5)<br>
+・[5.ツール](#section5)<br>
+・[6.テストメソッドの構成](#section6)<br>
 ・[9.基本略語](#section9)<br>
 
 # <a name="section1"> 1.目的
@@ -99,8 +100,16 @@ test<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 testFetch_200OK_whenKeywordForTokyo	
 ```	
 
-# <a name="section5"> 5. テストメソッドの構成について
-テストメソッドの構成は、Four Phase Testに準拠するものとする。
+# <a name="section5"> 5. ツール
+ユニットテストは、XCodeに標準搭載されているXCTestを利用することとする。
+
+# <a name="section6"> 6. テストメソッドの構成について
+テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施することとする。<br>
+
+クラス内で共通の前処理は、setUp、後処理はtearDownで行うものとし、<br>
+他のテストに副作用のないようにすること<br>
+
+なお、個別テスト内のtest◯◯の構成は、Four Phase Testに準拠するものとする。
 
 | フェーズ | 説明 |
 |---|---|
@@ -133,6 +142,7 @@ class PhotoSearchAPITests: XCTestCase {
         // 3. Verify
         // 4.1. TearDown
     }
+}
 
 ```
 
