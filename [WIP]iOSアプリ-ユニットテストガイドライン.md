@@ -1,13 +1,13 @@
 # 目次
-・1.[目的](#section1)<br>
-・2.[方針](#section2)<br>
-・3.[ディレクトリ構成](#section3)<br>
-・4.[命名規則](#section4)<br>
-・5.[ツール](#section5)<br>
-・6.[テストメソッドの粒度](#section6)<br>
-・7.[テストメソッドの構成](#section7)<br>
-・8.[外部依存のあるテスト](#section8)<br>
-・9.[その他](#section9)<br>
+1.[目的](#section1)<br>
+2.[方針](#section2)<br>
+3.[ディレクトリ構成](#section3)<br>
+4.[命名規則](#section4)<br>
+5.[ツール](#section5)<br>
+6.[テストメソッドの粒度](#section6)<br>
+7.[テストメソッドの構成](#section7)<br>
+8.[外部依存のあるテスト](#section8)<br>
+9.[その他](#section9)<br>
 
 # <a name="section1"> 1.目的
 ソフトウエアの品質を高めることを目的とする。<br><br>
