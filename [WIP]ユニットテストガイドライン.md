@@ -104,7 +104,7 @@ test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 test_fetch_200OK_whenKeywordForTokyo	
 ```	
 
-期待される例外には、cannotという接頭語をつけること。<br>
+(※)期待される例外には、cannotという接頭語をつけること。<br>
 
 例）<br>
 
@@ -271,4 +271,3 @@ final class SpyPhotoSearchAPI: PhotoSearchLoadable {
 |---|---|
 | SUT | テスト対象を指す(System Under Test) |
 | DOC | 依存するコンポーネントを指す (Depended-On Component) |
-
