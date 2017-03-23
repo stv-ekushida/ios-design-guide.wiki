@@ -423,7 +423,7 @@ Info.plist名は、下記のとおりとする。
 |---|---|
 |開発環境|MyApp-development.plist |
 |ステージング環境|MyApp-staging.plist |
-|本番環境|Info.plist |
+|本番環境|MyApp-appstore-Info.plist |
 
 ### マクロ名
 マクロ名は、下記のとおりとする。
