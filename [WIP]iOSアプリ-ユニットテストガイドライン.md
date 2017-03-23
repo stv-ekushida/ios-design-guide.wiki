@@ -166,20 +166,20 @@ class PhotoSearchAPITests: XCTestCase {
     override func setUp() {
         super.setUp()
 
-        // 1. Setup（クラス内共通）
+        // 1. Setup（共通処理）
     }
 
     override func tearDown() {
         super.tearDown()
-        // 4. TearDown（クラス内共通）
+        // 4. TearDown（共通処理）
     }
 
     func test_fetch_200OK_whenKeywordForTokyo() {
 
-        // 1.Setup（テストメソッド個別処理）
+        // 1.Setup（個別処理）
         // 2.Exercise
         // 3.Verify
-        // 4.TearDown（テストメソッド個別処理）
+        // 4.TearDown（個別処理）
     }
 }
 
