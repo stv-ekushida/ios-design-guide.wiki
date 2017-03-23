@@ -300,14 +300,14 @@ cocoapods-keysを利用して、プロジェクト環境から切り出して管
 ```
 sudo gem install cocoapods-keys
 ```
-### 設定
-#### ②.env ファイルを作成する
+### ②設定
+#### 1).env ファイルを作成する
 
 ```:.env
 Secretkey="secretValue"
 PrivateKey="privateValue"
 ```
-#### ③Podfileファイルを作成する
+#### 2) Podfileファイルを作成する
 
 ```
 plugin 'cocoapods-keys', {
@@ -318,7 +318,7 @@ plugin 'cocoapods-keys', {
 ]}
 ```
 
-#### ④pod installする
+#### 3) pod installする
 
 # <a name="section6">6. ビルド
 
