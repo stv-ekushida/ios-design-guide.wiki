@@ -122,9 +122,9 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 原則、XCTestの利用を推奨するが、プロジェクト方針により、ライブラリの利用も可とする。
 
 #### 参考
-[・Quick](https://github.com/Quick/Quick)
-[・GHUnit](https://github.com/gh-unit/gh-unit)
-[・OCMoc](https://github.com/erikdoe/ocmock)
+[・Quick](https://github.com/Quick/Quick)<br>
+[・GHUnit](https://github.com/gh-unit/gh-unit)<br>
+[・OCMoc](https://github.com/erikdoe/ocmock)<br>
 
 # <a name="section6"> 6. テストメソッドの粒度
 原則、1つのテストメソッドで1つの条件をテストすること。<br>
