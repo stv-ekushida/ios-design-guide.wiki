@@ -331,7 +331,17 @@ plugin 'cocoapods-keys', {
     ├─ MyApp[Staging]
     ├─ MyApp[AppStore]
 
+### Info.plist名
+Info.plist名は、下記のとおりとする。
+
+| テスト環境 | マクロ名 |
+|---|---|
+|開発環境|MyApp-development.plist |
+|ステージング環境|MyApp-staging.plist |
+|本番環境|Info.plist |
+
 ### マクロ名
+マクロ名は、下記のとおりとする。
 
 | テスト環境 | マクロ名 |
 |---|---|
