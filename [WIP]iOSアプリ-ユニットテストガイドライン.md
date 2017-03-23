@@ -249,7 +249,6 @@ class PhotoSearchAPITests: XCTestCase {
 
                 switch result {
                 case .normal(let result) :
-                    XCTAssertNotNil(result)
                     XCTAssertTrue(result.items.count > 0)
 
                 case .error(let error) :
