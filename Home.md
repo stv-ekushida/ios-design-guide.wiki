@@ -290,7 +290,7 @@ NSUserDefaultsやCoreData等に保存してはいけない。<br>
 パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるため、<br>
 secureTextEntryをtrueにしておく。
 
-#<a name="section6">6. ビルド
+# <a name="section6">6. ビルド
 
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
