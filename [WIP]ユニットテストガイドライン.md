@@ -101,7 +101,7 @@ test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 ・前提条件：「東京」というキーワードで検索した場合<br>
 
 ```
-test_fetch_photoFoundOver1_whenKeywordForTokyo	
+test_fetch_photoFoundOverOne_whenKeywordForTokyo	
 ```	
 
 (※)期待される例外には、cannotという接頭語をつけること。<br>
@@ -109,7 +109,7 @@ test_fetch_photoFoundOver1_whenKeywordForTokyo
 例）<br>
 
 ```
-test_fetch_cannotPhotoFound0_whenKeywordForNoTarget	
+test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget	
 ```
 
 # <a name="section5"> 5. ツール
