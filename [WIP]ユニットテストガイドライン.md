@@ -2,7 +2,8 @@
 ・[1.目的](#section1)<br>
 ・[2.方針](#section2)<br>
 ・[3.ディレクトリの構成](#section3)<br>
-・[4.命名規則](#section3)<br>
+・[4.命名規則](#section4)<br>
+・[5.テストメソッドの構成](#section5)<br>
 ・[9.基本略語](#section9)<br>
 
 # <a name="section1"> 1.目的
@@ -97,6 +98,16 @@ test<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 ```
 testFetch_200OK_whenKeywordForTokyo	
 ```	
+
+# <a name="section5"> 5. テストメソッドの構成について
+テストメソッドの構成は、Four Phase Testに準拠するものとする。
+
+| フェーズ | 説明 |
+|---|---|
+|Setup|前処理|
+|Exercise|実行|
+|Verify|検証|
+|TearDown|後処理 |
 
 # <a name="section9"> 9.基本略語			
 
