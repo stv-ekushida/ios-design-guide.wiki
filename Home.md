@@ -301,13 +301,13 @@ cocoapods-keysを利用して、プロジェクトから環境から切り出し
 sudo gem install cocoapods-keys
 ```
 ### 設定
-#### env ファイルを作成する
+#### .env ファイルを作成する
 
 ```:.env
 Secretkey="secretValue"
 PrivateKey="privateValue"
 ```
-#### Podfile
+#### Podfileファイルを作成する
 
 ```
 plugin 'cocoapods-keys', {
