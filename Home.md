@@ -331,6 +331,28 @@ plugin 'cocoapods-keys', {
     ├─ MyApp[Staging]
     ├─ MyApp[AppStore]
 
+### マクロ名
+
+| テスト環境 | マクロ名 |
+|---|---|
+|開発環境|DEVELOPMENT |
+|ステージング環境|STAGING |
+|本番環境|- |
+
+例） URLの向き先を変える場合の例
+
+```
+	var baseUrl: String {
+        #if DEVELOPMENT
+            return "http://dev-foo.bar.jp"
+        #elseif STAGING
+            return "https://stg-foo.bar.jp"
+        #else
+            return "https://prod-foo.bar.jp"
+        #endif
+    }
+```    
+
 # <a name="section7">7. 解析
 
 ## ⅰ. クラッシュログ
