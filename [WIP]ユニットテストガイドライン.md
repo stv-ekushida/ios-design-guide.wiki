@@ -192,7 +192,7 @@ final class SpyPhotoSearchAPI: PhotoSearchLoadable {
 import XCTest
 @testable import sample_project
 
-class PhotoSearchLoadableTests: XCTestCase {
+class PhotoSearchAPITests: XCTestCase {
 
     let api = PhotoSearchAPI()
     let loadable = SpyPhotoSearchAPI()
