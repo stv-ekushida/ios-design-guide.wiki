@@ -39,3 +39,22 @@
 #### ②制御フローテスト
 ・命令網羅テスト(C0)<br>
 ・条件網羅テスト(C1)<br>
+
+# 3. テストクラスの構成
+プロダクトコードと同一のディレクトリ構成とする。
+
+例）MVCの場合
+
+├─ Models
+├─ Views
+├─ Controllers 
+├─ Utils
+├─ Helpers
+├─ Extensions
+├─ Others
+
+
+
+
+
+
