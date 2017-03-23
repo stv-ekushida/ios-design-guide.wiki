@@ -293,7 +293,7 @@ secureTextEntryをtrueにしておく。
 
 ## ⅴ.センシティブな情報
 センシティブな情報（API Key等）は、<br>
-cocoapods-keysを利用して、プロジェクトから環境から切り出して管理すること。<br>
+cocoapods-keysを利用して、プロジェクト環境から切り出して管理すること。<br>
 
 ### インストール
 
