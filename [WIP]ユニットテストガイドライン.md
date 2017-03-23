@@ -168,7 +168,7 @@ class PhotoSearchAPITests: XCTestCase {
 import XCTest
 @testable import sample_project
 
-final class SpyPhotoSearchAPITests: PhotoSearchLoadable {
+final class SpyPhotoSearchAPI: PhotoSearchLoadable {
 
     var result: PhotoSearchStatus?
     var asyncExpectation: XCTestExpectation?
@@ -186,7 +186,61 @@ final class SpyPhotoSearchAPITests: PhotoSearchLoadable {
 }
 ```
 
+### SUT
 
+```
+import XCTest
+@testable import sample_project
+
+class PhotoSearchLoadableTests: XCTestCase {
+
+    let api = PhotoSearchAPI()
+    let loadable = SpyPhotoSearchAPI()
+
+    override func setUp() {
+        super.setUp()
+        api.loadable = loadable
+    }
+
+    override func tearDown() {
+        super.tearDown()
+        api.loadable = nil
+    }
+
+    func testfetch_200OK_WhenKeywordSwift() {
+
+        // 1.Setup
+        let exp = expectation(description: "「Swift」で検索したときのテスト")
+        loadable.asyncExpectation = exp
+
+        // 2. Exercise
+        api.fetch(title: "Swift", page: 1)
+
+        // 3. Verify
+        waitForExpectations(timeout: 1) { error in
+            if let error = error {
+                XCTFail("waitForExpectationsエラー: \(error)")
+            }
+
+            if let result = self.loadable.result {
+
+                switch result {
+                case .normal(let result) :
+                    XCTAssertNotNil(result)
+                    XCTAssertTrue(result.items.count > 0)
+                    XCTAssertEqual(result.page, 1)
+
+                case .error(let error) :
+                    XCTFail(error.localizedDescription)
+
+                default:
+                    XCTFail("")
+                }
+            }
+        }
+    }
+}
+```
 
 # <a name="section9"> 9.略語			
 
