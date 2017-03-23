@@ -62,4 +62,21 @@
 
 # 4. 命名規則
 
+## 4.1 クラス名
+クラス名は、<プロダクトコードのクラス名> + Testsとする。
+
+例)PhotoSearchAPIの場合
+PhotoSearchAPITests
+
+## 4.2 メソッド名
+
+メソッド名は、test + <テスト対象メソッド名> + <期待する振る舞い/結果> + <前提条件>
+
+例）
+・テスト対象メソッド名がfetch<br>				
+・期待する結果がOK(200)<br>				
+・前提条件が「東京」というキーワードで検索したとき<br><br>
+
+testFetch_200OK_whenKeywordForTokyo	
+				
 
