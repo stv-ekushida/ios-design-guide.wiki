@@ -121,7 +121,15 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 
 ### 良い例
 
+```
+   TBD
+```
+
 ### 悪い例
+
+```
+   TBD
+```
 
 # <a name="section7"> 7. テストメソッドの構成
 テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施することとする。<br>
