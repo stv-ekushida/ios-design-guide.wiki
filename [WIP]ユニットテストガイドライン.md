@@ -4,7 +4,7 @@
 ・[3.ディレクトリ構成](#section3)<br>
 ・[4.命名規則](#section4)<br>
 ・[5.ツール](#section5)<br>
-・[6.テストメソッドの粒度について](#section6)<br>
+・[6.テストメソッドの粒度](#section6)<br>
 ・[7.テストメソッドの構成](#section7)<br>
 ・[8.外部依存のあるテストについて](#section8)<br>
 ・[9.略語](#section9)<br>
@@ -107,11 +107,15 @@ test_fetch_200OK_whenKeywordForTokyo
 # <a name="section5"> 5. ツール
 ユニットテストは、XCodeに標準搭載されているXCTestを利用することとする。
 
-# <a name="section6"> 6. テストメソッドの粒度について
+# <a name="section6"> 6. テストメソッドの粒度
 原則、1つのテストメソッドで1つの条件をテストすること。<br>
 複数のアサーションを設定すると、失敗したアサート以降の処理が実行されないため。<br>
 
-# <a name="section7"> 7. テストメソッドの構成について
+### 良い例
+
+### 悪い例
+
+# <a name="section7"> 7. テストメソッドの構成
 テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施することとする。<br>
 
 クラス内共通の前処理はsetUp、後処理はtearDownで行うものとし、<br>
