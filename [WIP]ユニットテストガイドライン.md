@@ -160,6 +160,33 @@ class PhotoSearchAPITests: XCTestCase {
 |モックオブジェクト | 非同期 | - | ◯ | 予め期待する値を間接出力に設定し、その値を返す<br> なお、検証はモックオブジェクト内で行う|
 |フェイクオブジェクト | 同期/非同期 | ◯ | ◯ |プロダクトコードの簡易版メソッド。 |
 
+## テストスパイの例
+
+### DOC
+
+```
+import XCTest
+@testable import sample_project
+
+final class SpyBooksBookSearchAPITests: PhotoSearchLoadable {
+
+    var result: PhotoSearchStatus?
+    var asyncExpectation: XCTestExpectation?
+
+    func setResult(result: PhotoSearchStatus) {
+
+        guard let expectation = asyncExpectation else {
+            XCTFail("")
+            return
+        }
+
+        self.result = result
+        expectation.fulfill()
+    }
+}
+```
+
+
 
 # <a name="section9"> 9.略語			
 
