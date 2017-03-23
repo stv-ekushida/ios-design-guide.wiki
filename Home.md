@@ -320,7 +320,7 @@ plugin 'cocoapods-keys', {
 
 #### 3) pod installする
 
-# <a name="section6">6. ビルド
+# <a name="section6"> 6. ビルド
 
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
