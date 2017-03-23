@@ -287,7 +287,8 @@ NSUserDefaultsやCoreData等に保存してはいけない。<br>
 プロダクトビルドでは、ログを表示しないうようにする。
 
 ## ⅳ.UI
-パスワード入力時にUITextFieldを利用する場合は、パスワードがクリアテキストで表示されるのを避けるため、<br>
+パスワード入力時にUITextFieldを利用する場合は、<br>
+パスワードがクリアテキストで表示されるのを避けるため、<br>
 secureTextEntryをtrueにしておく。
 
 # <a name="section6">6. ビルド
