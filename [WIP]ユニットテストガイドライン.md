@@ -140,10 +140,10 @@ class PhotoSearchAPITests: XCTestCase {
 
     func test_fetch_200OK_whenKeywordForTokyo() {
 
-        // 1.1. Setup
-        // 2. Exercise
-        // 3. Verify
-        // 4.1. TearDown
+        // 1.Setup（クラス個別処理）
+        // 2.Exercise
+        // 3.Verify
+        // 4.TearDown（クラス個別処理）
     }
 }
 
