@@ -292,8 +292,8 @@ NSUserDefaultsやCoreData等に保存してはいけない。<br>
 secureTextEntryをtrueにしておく。
 
 ## ⅴ.センシティブな情報
-センシティブな情報（API Key等）は、
-プロジェクトから環境から切り出して管理すること。
+センシティブな情報（API Key等）は、<br>
+cocoapods-keysを利用して、プロジェクトから環境から切り出して管理すること。<br>
 
 ### インストール
 
