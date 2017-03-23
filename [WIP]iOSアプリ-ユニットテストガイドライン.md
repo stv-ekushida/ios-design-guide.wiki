@@ -143,10 +143,10 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 ```
 
 # <a name="section7"> 7. テストメソッドの構成
-テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施すること。<br>
+テストメソッドは、setUp　→ test◯◯（テスト対象） → tearDownの流れで実施すること。<br>
 
 共通の前処理はsetUp、後処理はtearDownで行うものとし、<br>
-他のテストに副作用のないようにすること<br>
+他のテストに副作用のないようにすること。<br>
 
 なお、個別のテストメソッドの構成は、Four Phase Testに準拠するものとする。
 
@@ -174,7 +174,7 @@ class PhotoSearchAPITests: XCTestCase {
         // 4. TearDown（共通処理）
     }
 
-    func test_fetch_200OK_whenKeywordForTokyo() {
+    func test_fetch_photoFoundOverOne_whenKeywordForTokyo() {
 
         // 1.Setup（個別処理）
         // 2.Exercise
