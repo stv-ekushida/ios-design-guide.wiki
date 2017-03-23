@@ -162,30 +162,6 @@ class PhotoSearchAPITests: XCTestCase {
 
 ## ①テストスパイの例
 
-### DOC
-
-```
-import XCTest
-@testable import sample_project
-
-final class SpyPhotoSearchAPI: PhotoSearchLoadable {
-
-    var result: PhotoSearchStatus?
-    var asyncExpectation: XCTestExpectation?
-
-    func setResult(result: PhotoSearchStatus) {
-
-        guard let expectation = asyncExpectation else {
-            XCTFail("")
-            return
-        }
-
-        self.result = result
-        expectation.fulfill()
-    }
-}
-```
-
 ### SUT
 
 ```
@@ -240,6 +216,30 @@ class PhotoSearchAPITests: XCTestCase {
                 }
             }
         }
+    }
+}
+```
+
+### DOC
+
+```
+import XCTest
+@testable import sample_project
+
+final class SpyPhotoSearchAPI: PhotoSearchLoadable {
+
+    var result: PhotoSearchStatus?
+    var asyncExpectation: XCTestExpectation?
+
+    func setResult(result: PhotoSearchStatus) {
+
+        guard let expectation = asyncExpectation else {
+            XCTFail("")
+            return
+        }
+
+        self.result = result
+        expectation.fulfill()
     }
 }
 ```
