@@ -6,7 +6,7 @@
 ・[5.ツール](#section5)<br>
 ・[6.テストメソッドの構成](#section6)<br>
 ・[7.外部依存のあるテストについて](#section7)<br>
-・[9.基本略語](#section9)<br>
+・[9.略語](#section9)<br>
 
 # <a name="section1"> 1.目的
 ソフトウエアの品質を高めることを目的とする。<br><br>
@@ -161,7 +161,7 @@ class PhotoSearchAPITests: XCTestCase {
 |フェイクオブジェクト | 同期/非同期 | ◯ | ◯ |プロダクトコードの簡易版メソッド。 |
 
 
-# <a name="section9"> 9.基本略語			
+# <a name="section9"> 9.略語			
 
 | 用語 | 説明 |
 |---|---|
