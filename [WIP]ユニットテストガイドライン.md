@@ -75,7 +75,7 @@
 ```
 
 例)<br>
-PhotoSearchAPIの場合<br>
+テスト対象クラスがPhotoSearchAPIの場合<br>
 
 ```
 PhotoSearchAPITests
