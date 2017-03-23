@@ -344,7 +344,7 @@ plugin 'cocoapods-keys', {
 ```
 	var baseUrl: String {
         #if DEVELOPMENT
-            return "http://dev-foo.bar.jp"
+            return "https://dev-foo.bar.jp"
         #elseif STAGING
             return "https://stg-foo.bar.jp"
         #else
