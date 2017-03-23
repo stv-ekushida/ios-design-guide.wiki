@@ -106,7 +106,7 @@ testFetch_200OK_whenKeywordForTokyo
 # <a name="section6"> 6. テストメソッドの構成について
 テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施することとする。<br>
 
-クラス内で共通の前処理は、setUp、後処理はtearDownで行うものとし、<br>
+クラス内共通の前処理はsetUp、後処理はtearDownで行うものとし、<br>
 他のテストに副作用のないようにすること<br>
 
 なお、個別テスト内のtest◯◯の構成は、Four Phase Testに準拠するものとする。
