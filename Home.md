@@ -334,7 +334,7 @@ plugin 'cocoapods-keys', {
 ### Info.plist名
 Info.plist名は、下記のとおりとする。
 
-| テスト環境 | マクロ名 |
+| テスト環境 | ファイル名 |
 |---|---|
 |開発環境|MyApp-development.plist |
 |ステージング環境|MyApp-staging.plist |
