@@ -104,6 +104,14 @@ test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 test_fetch_200OK_whenKeywordForTokyo	
 ```	
 
+期待される例外には、cannotという接頭語をつけること。<br>
+
+例）<br>
+
+```
+test_fetch_cannot200OK_whenKeywordForNotFound	
+```
+
 # <a name="section5"> 5. ツール
 ユニットテストは、XCodeに標準搭載されているXCTestを利用することとする。
 
