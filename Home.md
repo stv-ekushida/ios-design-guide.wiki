@@ -295,19 +295,19 @@ secureTextEntryをtrueにしておく。
 センシティブな情報（API Key等）は、<br>
 cocoapods-keysを利用して、プロジェクト環境から切り出して管理すること。<br>
 
-### インストール
+### ①インストール
 
 ```
 sudo gem install cocoapods-keys
 ```
 ### 設定
-#### .env ファイルを作成する
+#### ②.env ファイルを作成する
 
 ```:.env
 Secretkey="secretValue"
 PrivateKey="privateValue"
 ```
-#### Podfileファイルを作成する
+#### ③Podfileファイルを作成する
 
 ```
 plugin 'cocoapods-keys', {
@@ -318,7 +318,7 @@ plugin 'cocoapods-keys', {
 ]}
 ```
 
-#### pod installする
+#### ④pod installする
 
 # <a name="section6">6. ビルド
 
