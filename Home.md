@@ -325,11 +325,11 @@ plugin 'cocoapods-keys', {
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
 
-例)
-
-    ├─ MyApp[Development]
-    ├─ MyApp[Staging]
-    ├─ MyApp[AppStore]
+| テスト環境 | マクロ名 |
+|---|---|
+|開発環境|MyApp[Development |
+|ステージング環境|MyApp[Staging] |
+|本番環境|MyApp[AppStore] |
 
 ### Info.plist名
 Info.plist名は、下記のとおりとする。
