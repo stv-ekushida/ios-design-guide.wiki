@@ -207,6 +207,8 @@ class PhotoSearchAPITests: XCTestCase {
         api.loadable = nil
     }
 
+    /// 「Swift」で検索したときの1件以上のデータが取得できることを確認する
+    /// check: items.count > 0
     func test_fetch_200OK_WhenKeywordSwift() {
 
         // 1.Setup
