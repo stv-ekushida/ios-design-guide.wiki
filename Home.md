@@ -291,6 +291,33 @@ NSUserDefaultsやCoreData等に保存してはいけない。<br>
 パスワードがクリアテキストで表示されるのを避けるため、<br>
 secureTextEntryをtrueにしておく。
 
+## ⅴ.センシティブな情報
+センシティブな情報（API Key等）は、
+プロジェクトから環境から切り出して管理すること。
+
+### インストール
+
+```
+sudo gem install cocoapods-keys
+```
+### 設定
+#### env ファイルを作成する
+
+```:.env
+Secretkey="secretValue"
+PrivateKey="privateValue"
+```
+#### Podfile
+
+```
+plugin 'cocoapods-keys', {
+  :project => "プロジェクト名",
+  :keys => [
+    "Secretkey",
+    "PrivateKey"
+]}
+```
+
 # <a name="section6">6. ビルド
 
 ## ⅰ.スキーム
