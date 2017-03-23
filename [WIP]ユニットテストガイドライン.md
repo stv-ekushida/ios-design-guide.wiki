@@ -181,6 +181,10 @@ class PhotoSearchAPITests: XCTestCase {
 
 ## ①テストスタブの例
 
+```
+    //TBD
+```
+
 ## ②テストスパイの例
 写真検索APIに検索キーワードを入力し、検索結果を確認するテスト
 
