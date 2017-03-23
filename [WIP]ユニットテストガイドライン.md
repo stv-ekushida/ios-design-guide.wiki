@@ -7,7 +7,7 @@
 ・[6.テストメソッドの粒度](#section6)<br>
 ・[7.テストメソッドの構成](#section7)<br>
 ・[8.外部依存のあるテスト](#section8)<br>
-・[9.略語](#section9)<br>
+・[9.その他](#section9)<br>
 
 # <a name="section1"> 1.目的
 ソフトウエアの品質を高めることを目的とする。<br><br>
@@ -269,7 +269,13 @@ final class SpyPhotoSearchAPI: PhotoSearchLoadable {
 }
 ```
 
-# <a name="section9"> 9.略語			
+# <a name="section9"> 9.その他			
+
+## ①その他のルール
+・テストクラスとプロダクションコードは分離しましょう。<br>
+・複数のテストケースで利用する機能は、ヘルパーやユーティリティを使いましょう。<br>
+
+## ②用語集
 
 | 用語 | 説明 |
 |---|---|
