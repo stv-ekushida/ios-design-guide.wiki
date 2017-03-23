@@ -145,17 +145,17 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 # <a name="section7"> 7. テストメソッドの構成
 テストメソッドは、setUp　→ test◯◯（テスト対象） → tearDownの流れで実施すること。<br>
 
-共通の前処理はsetUp、後処理はtearDownで行うものとし、<br>
+共通の事前処理はsetUp、事後処理はtearDownで行うものとし、<br>
 他のテストに副作用のないようにすること。<br>
 
 なお、個別のテストメソッドの構成は、Four Phase Testに準拠するものとする。
 
 | フェーズ | 説明 |
 |---|---|
-|Setup|前処理|
+|Setup|事前処理|
 |Exercise|実行|
 |Verify|検証|
-|TearDown|後処理 |
+|TearDown|事後処理 |
 
 ```
 import XCTest
