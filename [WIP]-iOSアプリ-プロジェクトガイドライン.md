@@ -49,7 +49,7 @@ class SampleViewController: UIViewController {
 [・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore) <br>
 [・objc-gitignore](https://github.com/github/gitignore/blob/master/Objective-C.gitignore)
 
-例)
+例).gitignore
 
 ```
 # Xcode
