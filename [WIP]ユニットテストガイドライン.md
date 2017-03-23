@@ -113,7 +113,7 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 ```
 
 # <a name="section5"> 5. ツール
-ユニットテストは、XCodeに標準搭載されているXCTestを利用することとする。
+ユニットテストは、XCodeに標準搭載されているXCTestを利用すること。
 
 # <a name="section6"> 6. テストメソッドの粒度
 原則、1つのテストメソッドで1つの条件をテストすること。<br>
@@ -132,7 +132,7 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 ```
 
 # <a name="section7"> 7. テストメソッドの構成
-テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施することとする。<br>
+テストメソッドは、setUp　→ test◯◯ → tearDownの流れで実施すること。<br>
 
 クラス内共通の前処理はsetUp、後処理はtearDownで行うものとし、<br>
 他のテストに副作用のないようにすること<br>
