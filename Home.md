@@ -199,7 +199,7 @@ synx <プロジェクト名>.xcproject
 画像ファイルの追加・削除・修正を行ってもプロジェクトファイルは変更されないため、<br>
 gitでのコンフリクトを避けることができる。
 
-#<a name="section2"> 2. ライブラリ
+# <a name="section2"> 2. ライブラリ
 ## ⅰ.AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
 
@@ -224,7 +224,7 @@ JSONデータのマッピングは、Mantleまたは、ObjectMapperを利用す�
 [・SDWebImage](https://github.com/rs/SDWebImage)<br>
 [・Kingfisher](https://github.com/onevcat/Kingfisher)
 
-#<a name="section3"> 3. アーキテクチャ
+# <a name="section3"> 3. アーキテクチャ
 アーキテクチャの選定は、チーム規模やメンバーのスキルセットによって判断すること。
 
 ## ⅰ.Model-View-Controller(MVC)
@@ -257,7 +257,7 @@ Appleのアーキテクチャ(MVC)
 |通知センター|1対多の関係でオブジェクトが複数のオブザーバーに対してイベントを発行するときに利用する。|
 |KVO|1対多の関係で監視されたキーに対して明示的にイベントを発生するときに利用する。|
 
-#<a name="section4">4. コーディングスタイル
+# <a name="section4">4. コーディングスタイル
 
 ## ⅰ.ネーミング
 Apple の [Objective-C のためのコーディングガイドライン][cocoa-coding-guidelines] と<br>
@@ -272,7 +272,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 [・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)<br>
 [・Objective-C コーディング規約](https://github.com/SmartTechVentures/Objective-C-style-guide)
 
-#<a name="section5">5. セキュリティ
+# <a name="section5">5. セキュリティ
 
 ## ⅰ.データ・ストレージ
 ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、<br>
@@ -301,7 +301,7 @@ secureTextEntryをtrueにしておく。
     ├─ MyApp[Staging]
     ├─ MyApp[AppStore]
 
-#<a name="section7">7. 解析
+# <a name="section7">7. 解析
 
 ## ⅰ. クラッシュログ
 クラッシュログにアクセスするために、Fabric(Crashlytics)を利用すること。
