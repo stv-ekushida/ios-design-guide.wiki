@@ -137,7 +137,7 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 クラス内共通の前処理はsetUp、後処理はtearDownで行うものとし、<br>
 他のテストに副作用のないようにすること<br>
 
-なお、個別テスト内のtest◯◯の構成は、Four Phase Testに準拠するものとする。
+なお、個別テスト内のテストメソッドの構成は、Four Phase Testに準拠するものとする。
 
 | フェーズ | 説明 |
 |---|---|
