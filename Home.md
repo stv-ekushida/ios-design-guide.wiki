@@ -318,6 +318,8 @@ plugin 'cocoapods-keys', {
 ]}
 ```
 
+#### pod installする
+
 # <a name="section6">6. ビルド
 
 ## ⅰ.スキーム
