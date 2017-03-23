@@ -97,11 +97,11 @@ test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 
 例）<br>
 ・テスト対象メソッド名がfetch<br>				
-・期待する結果がOK(200)<br>				
+・期待する結果が1件以上の写真が見つかること<br>				
 ・前提条件が「東京」というキーワードで検索した場合<br>
 
 ```
-test_fetch_200OK_whenKeywordForTokyo	
+test_fetch_photoFoundOver1_whenKeywordForTokyo	
 ```	
 
 (※)期待される例外には、cannotという接頭語をつけること。<br>
@@ -109,7 +109,7 @@ test_fetch_200OK_whenKeywordForTokyo
 例）<br>
 
 ```
-test_fetch_cannot200OK_whenKeywordForNotFound	
+test_fetch_cannotPhotoFound0_whenKeywordForNoTarget	
 ```
 
 # <a name="section5"> 5. ツール
