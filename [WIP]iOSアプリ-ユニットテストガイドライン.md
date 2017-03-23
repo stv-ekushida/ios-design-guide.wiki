@@ -118,10 +118,10 @@ test_fetch_cannotPhotoFoundZero_whenKeywordForNoTarget
 # <a name="section5"> 5. ツール
 ユニットテストは、XCodeに標準搭載されているXCTestを利用すること。
 
-## ライブラリ
+### ライブラリ
 原則、XCTestの利用を推奨するが、プロジェクト方針により、ライブラリの利用も可とする。
 
-### 参考
+#### 参考
 [・Quick](https://github.com/Quick/Quick)
 [・GHUnit](https://github.com/gh-unit/gh-unit)
 [・OCMoc](https://github.com/erikdoe/ocmock)
