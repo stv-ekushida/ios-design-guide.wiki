@@ -2,7 +2,7 @@
 ・[1.目的](#section1)<br>
 ・[2.方針](#section2)<br>
 ・[3.テストクラスの構成](#section3)<br>
-
+・[9.基本用語](#section9)<br>
 
 # <a name="section1"> 1.目的
 ソフトウエアの品質を高めることを目的とする。<br><br>
@@ -64,7 +64,7 @@
 必ずユニットテストするものとする。<br>
 それ以外のディレクトリは、プロジェクト方針に従うものとする。
 
-# 4. 命名規則
+#   <a name="section4"> 4. 命名規則
 
 ## 4.1 クラス名
 クラス名の命名は、下記の通りとする。<br>
@@ -95,5 +95,12 @@ test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 
 ```
 testFetch_200OK_whenKeywordForTokyo	
-```				
+```	
+
+# <a name="section9"> 9.基本用語			
+
+| 用語 | 説明 |
+|---|---|
+| SUT | テスト対象を指す(System Under Test) |
+| DOC | 依存するコンポーネントを指す (Depended-On Component) |
 
