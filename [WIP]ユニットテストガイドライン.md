@@ -89,7 +89,7 @@ PhotoSearchAPITests
 メソッド名の命名は、下記の通りとする。<br>
 
 ```
-test<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提条件>
+test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提条件>
 ```
 
 例）<br>
@@ -98,7 +98,7 @@ test<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 ・前提条件が「東京」というキーワードで検索した場合<br>
 
 ```
-testFetch_200OK_whenKeywordForTokyo	
+test_fetch_200OK_whenKeywordForTokyo	
 ```	
 
 # <a name="section5"> 5. ツール
@@ -136,7 +136,7 @@ class PhotoSearchAPITests: XCTestCase {
         // 4. TearDown（クラス内共通）
     }
 
-    func testFetch_200OK_whenKeywordForTokyo() {
+    func test_fetch_200OK_whenKeywordForTokyo() {
 
         // 1.1. Setup
         // 2. Exercise
@@ -207,7 +207,7 @@ class PhotoSearchAPITests: XCTestCase {
         api.loadable = nil
     }
 
-    func testfetch_200OK_WhenKeywordSwift() {
+    func test_fetch_200OK_WhenKeywordSwift() {
 
         // 1.Setup
         let exp = expectation(description: "「Swift」で検索したときのテスト")
