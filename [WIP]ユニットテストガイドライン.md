@@ -51,7 +51,8 @@
 ・命令網羅テスト(C0)<br>
 ・条件網羅テスト(C1)<br>
 
-※コードカバレージ１００%は、目指さない。
+※コードカバレージ１００%は、目指さない。<br>
+C0のコードカバレージは、[XCodeの機能](https://developer.apple.com/jp/documentation/ToolsLanguages/Conceptual/Xcode_Overview/CheckingCodeCoverage/CheckingCodeCoverage.html)を利用すること。
 
 #  <a name="section3"> 3. ディレクトリ構成
 プロダクトコードと同一のディレクトリ構成とする。
