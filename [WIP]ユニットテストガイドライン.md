@@ -69,7 +69,8 @@
 <プロダクトコードのクラス名>Tests
 ```
 
-例)PhotoSearchAPIの場合<br>
+例)<br>
+PhotoSearchAPIの場合<br>
 
 ```
 PhotoSearchAPITests
@@ -86,7 +87,7 @@ test_<テスト対象メソッド名>_<期待する振る舞い/結果>_<前提�
 例）<br>
 ・テスト対象メソッド名がfetch<br>				
 ・期待する結果がOK(200)<br>				
-・前提条件が「東京」というキーワードで検索したとき<br>
+・前提条件が「東京」というキーワードで検索した場合<br>
 
 ```
 testFetch_200OK_whenKeywordForTokyo	
