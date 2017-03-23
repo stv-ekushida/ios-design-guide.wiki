@@ -211,7 +211,6 @@ class PhotoSearchAPITests: XCTestCase {
                 case .normal(let result) :
                     XCTAssertNotNil(result)
                     XCTAssertTrue(result.items.count > 0)
-                    XCTAssertEqual(result.page, 1)
 
                 case .error(let error) :
                     XCTFail(error.localizedDescription)
