@@ -227,7 +227,8 @@ secureTextEntryをtrueにしておく。
 センシティブな情報（API Key等）は、<br>
 cocoapods-keysを利用して、プロジェクト環境から切り出して管理すること。<br>
 
-cocoapods-keysの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/cocoapods-keys%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
+cocoapods-keysの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/cocoapods-keys%E3%81%AE%E5%B0%8E%E5%85%A5)を参照 <br>
+なお、.env ファイルを.gitignoreに追加しておくこと。
 
 # <a name="section6"> 6. ビルド
 
