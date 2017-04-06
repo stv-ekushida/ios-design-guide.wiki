@@ -1,29 +1,29 @@
-#  事前準備
+##  事前準備
 
-## 1. Homebrewをインストールする。
+### 1. Homebrewをインストールする。
 
 ```
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 $ brew -v
 ```
 
-## 2. DoxygenとGraphvizをインストールする。
+### 2. DoxygenとGraphvizをインストールする。
 
 ```
 $ brew install doxygen
 $ brew install graphviz
 ```
 
-# 使い方
+## 使い方
 
-## 1. 設定ファイルを出力
+### 1. 設定ファイルを出力
 
 ```
 $ doxygen -g
 
 ```
 
-## 2. 設定を変えたい場合は、Doxyfileを変更する。
+### 2. 設定を変えたい場合は、Doxyfileを変更する。
 デフォルトでOFFになっているもののONにした方がよいと考えられる主なオプションは以下の通りです
 
 option | default | description
@@ -38,13 +38,12 @@ DOT_NUM_THREAD | 0 | スレッド数
 CALL_GRAPH | NO | 関数やメソッドを呼び出す側の依存関係を描画する
 CALLER_GRAPH | NO | 関数やメソッドを呼び出される側の依存関係を描画する 
 
-
-## 3. クラス図を出力する。
+### 3. クラス図を出力する。
 所定のディレクトリに移動する後、以下のコマンドをうつ
 
 ```
 $ doxygen
 ```
 
-## 4. クラス図を確認する。
+### 4. クラス図を確認する。
 サブディレクトリのhtml/index.htmlを開く
