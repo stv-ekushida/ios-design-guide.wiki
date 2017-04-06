@@ -49,7 +49,7 @@ class SampleViewController: UIViewController {
 [・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore) <br>
 [・objc-gitignore](https://github.com/github/gitignore/blob/master/Objective-C.gitignore)
 
-例)(.gitignore)[https://github.com/stv-ekushida/ios-design-guide/wiki/.gitignore]
+例) [.gitignore](https://github.com/stv-ekushida/ios-design-guide/wiki/.gitignore)
 
 #### 2)ブランチ
 [git-flow](http://nvie.com/posts/a-successful-git-branching-model/)モデルに準拠する。
