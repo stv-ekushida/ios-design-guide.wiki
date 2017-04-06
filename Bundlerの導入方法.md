@@ -21,7 +21,12 @@ gem 'cocoapods', '0.39.0'
 ```
 
 ## CocoaPods のインストール
+
+```
 bundle install --path vendor/bundle
+```
 
 ## Pod Update
+```
 bundle exec pod update
+```
