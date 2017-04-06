@@ -288,7 +288,7 @@ Info.plist名は、下記のとおりとする。
 # <a name="section8">8. ツール
 
 ## ⅰ. Charles
-https通信をキャプチャするツールです。
+https通信をキャプチャするツールです。<br>
 導入方法は[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Charles%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
 https://www.charlesproxy.com/download/latest-release/
@@ -306,13 +306,13 @@ http://sqlitebrowser.org/
 ## ⅳ. Doxygen
 ドキュメント自動生成ツールです。<br>
 Objective-Cのみに対応しています。<br>
-Swiftには対応していません。
-導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Doxygen%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
+Swiftには対応していません。<br>
+導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Doxygen%E3%81%AE%E5%B0%8E%E5%85%A5)を参照<br>
 
 http://www.doxygen.jp/
 
 ## ⅴ.simpholders
 アプリ管理ツールです。<br>
-アプリ内に保存したDBのパスを取得するときに便利です。
+アプリ内に保存したDBのパスを取得するときに便利です。<br>
 
 https://simpholders.com/
