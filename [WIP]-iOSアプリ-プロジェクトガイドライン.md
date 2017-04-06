@@ -306,6 +306,7 @@ http://sqlitebrowser.org/
 ドキュメント自動生成ツールです。<br>
 Objective-Cのみに対応しています。<br>
 Swiftには対応していません。
+導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Doxygen%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
 http://www.doxygen.jp/
 
