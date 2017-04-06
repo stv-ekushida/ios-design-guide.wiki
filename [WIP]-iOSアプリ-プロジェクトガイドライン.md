@@ -153,10 +153,12 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
 
 #### 1) Cocoa Pods
-Cocoa Podsの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Cocoa-Pods%E3%81%AE%E5%B0%8E%E5%85%A5)
 
-プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
-Bundlerの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Bundler%E3%81%AE%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
+なお、プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
+
+Cocoa Podsの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Cocoa-Pods%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
+
+Bundlerの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Bundler%E3%81%AE%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)を参照
 
 ##### ライブラリバージョンの指定
 Podfileに追加したライブラリは、バージョンを指定すること。
@@ -171,7 +173,7 @@ end
 ```
 
 #### 2) Carthage
-Carthageの導入方法は[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/carthage%E3%81%AE%E5%B0%8E%E5%85%A5)
+Carthageの導入方法は[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/carthage%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
 ## ⅲ.プロジェクトの構成
 MVCにより下記のようなディレクトリ構成を維持する。
@@ -309,30 +311,7 @@ secureTextEntryをtrueにしておく。
 センシティブな情報（API Key等）は、<br>
 cocoapods-keysを利用して、プロジェクト環境から切り出して管理すること。<br>
 
-### ①インストール
-
-```
-sudo gem install cocoapods-keys
-```
-### ②設定
-#### 1).env ファイルを作成する
-
-```:.env
-Secretkey="secretValue"
-PrivateKey="privateValue"
-```
-#### 2) Podfileファイルを作成する
-
-```
-plugin 'cocoapods-keys', {
-  :project => "プロジェクト名",
-  :keys => [
-    "Secretkey",
-    "PrivateKey"
-]}
-```
-
-#### 3) pod installする
+cocoapods-keysの導入方法は、[こちら]()を参照
 
 # <a name="section6"> 6. ビルド
 
