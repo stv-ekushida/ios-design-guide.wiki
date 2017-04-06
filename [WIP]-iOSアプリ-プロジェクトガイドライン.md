@@ -289,6 +289,7 @@ Info.plist名は、下記のとおりとする。
 
 ## ⅰ. Charles
 https通信をキャプチャするツールです。
+導入方法は[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Charles%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
 https://www.charlesproxy.com/download/latest-release/
 
