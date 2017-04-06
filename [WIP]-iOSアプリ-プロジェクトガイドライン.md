@@ -153,35 +153,10 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
 
 #### 1) Cocoa Pods
-プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、<br>
-Bundlerを利用すること。
+導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Cocoa-Pods%E3%81%AE%E5%B0%8E%E5%85%A5)
 
-##### Bundler
-###### インストール
-
-```
-sudo gem install bundler
-```
-
-###### 初期化
-
-```
-cd  <プロジェクト名>.codeproj
-bundle init
-```
-
-###### Gemfileの編集
-
-```
-source "https://rubygems.org"
-gem 'cocoapods', '0.39.0'
-```
-
-###### CocoaPods のインストール
-bundle install --path vendor/bundle
-
-###### Pod Update
-bundle exec pod update
+プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
+Bundlerの導入方法は、[こちら]()
 
 ##### ライブラリバージョンの指定
 Podfileに追加したライブラリは、バージョンを指定すること。
