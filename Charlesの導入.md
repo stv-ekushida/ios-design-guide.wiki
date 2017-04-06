@@ -2,7 +2,7 @@
 ## インストール
 
 ①下記よりインストールする。<br>
-https://www.charlesproxy.com/download/<br><br>
+https://www.charlesproxy.com/download/<br>
 
 ②MacをWi-Fiに接続する。<br>
 ③Charlesを起動し、ダイアログが表示されたら、「Grant Privileges」を選択する。<br>
