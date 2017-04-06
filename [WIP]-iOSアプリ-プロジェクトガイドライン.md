@@ -156,7 +156,7 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Cocoa-Pods%E3%81%AE%E5%B0%8E%E5%85%A5)
 
 プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
-Bundlerの導入方法は、[こちら]()
+Bundlerの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Bundler%E3%81%AE%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
 
 ##### ライブラリバージョンの指定
 Podfileに追加したライブラリは、バージョンを指定すること。
@@ -172,23 +172,7 @@ end
 
 #### 2) Carthage
 
-##### インストール
 
-```
-brew install carthage
-```
-
-##### ビルド
-
-```
-carthage update --platform iOS
-```
-
-##### RunScriptの設定
-/usr/local/bin/carthage copy-frameworks
-
-##### InputFile
-$(SRCROOT)/Carthage/Build/iOS/<ライブラリ名>
 
 ## ⅲ.プロジェクトの構成
 MVCにより下記のようなディレクトリ構成を維持する。
