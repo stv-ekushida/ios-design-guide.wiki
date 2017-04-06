@@ -49,90 +49,7 @@ class SampleViewController: UIViewController {
 [・swift-gitignore](https://github.com/github/gitignore/blob/master/Swift.gitignore) <br>
 [・objc-gitignore](https://github.com/github/gitignore/blob/master/Objective-C.gitignore)
 
-例).gitignore
-
-```
-# Xcode
-#
-# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
-
-
-## Build generated
-build/
-DerivedData/
-
-
-## Various settings
-*.pbxuser
-!default.pbxuser
-*.mode1v3
-!default.mode1v3
-*.mode2v3
-!default.mode2v3
-*.perspectivev3
-!default.perspectivev3
-xcuserdata/
-
-
-## Other
-*.moved-aside
-*.xcuserstate
-
-
-## Obj-C/Swift specific
-*.hmap
-*.ipa
-*.dSYM.zip
-*.dSYM
-
-
-## Playgrounds
-timeline.xctimeline
-playground.xcworkspace
-
-
-# Swift Package Manager
-#
-# Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
-# Packages/
-.build/
-
-
-# CocoaPods
-#
-# We recommend against adding the Pods directory to your .gitignore. However
-# you should judge for yourself, the pros and cons are mentioned at:
-# https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
-#
-# Pods/
-
-
-# cocoapods-keys
-.env
-
-
-# Carthage
-#
-# Add this line if you want to avoid checking in source code from Carthage dependencies.
-# Carthage/Checkouts
-
-
-Carthage/Build
-
-
-# fastlane
-#
-# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
-# screenshots whenever they are needed.
-# For more information about the recommended setup visit:
-# https://github.com/fastlane/fastlane/blob/master/fastlane/docs/Gitignore.md
-
-
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots
-fastlane/test_output
-```
+例)(.gitignore)[]
 
 #### 2)ブランチ
 [git-flow](http://nvie.com/posts/a-successful-git-branching-model/)モデルに準拠する。
@@ -311,7 +228,7 @@ secureTextEntryをtrueにしておく。
 センシティブな情報（API Key等）は、<br>
 cocoapods-keysを利用して、プロジェクト環境から切り出して管理すること。<br>
 
-cocoapods-keysの導入方法は、[こちら]()を参照
+cocoapods-keysの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/cocoapods-keys%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
 # <a name="section6"> 6. ビルド
 
