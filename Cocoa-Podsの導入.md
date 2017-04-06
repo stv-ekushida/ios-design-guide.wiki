@@ -1,11 +1,11 @@
-# ①インストール
+## ①インストール
 
 ```
 sudo gem install cocoapods
 ```
 
-# ②設定
-## PodFileの導入
+## ②設定
+### PodFileの導入
 プロジェクトのフォルダへ移動して、以下を実行する。<br>
 実行後、Podfileが自動生成される。
 
@@ -13,7 +13,7 @@ sudo gem install cocoapods
 pod init
 ```
 
-## 各種ライブラリのインストール
+### 各種ライブラリのインストール
 Podfileにライブラリを追加し、下記を実行する。<br>
 ライブラリのインストール後、`.xcproject` の代わりに<br>
  `.xcworkspace` ファイルを開く必要がある。
@@ -22,7 +22,7 @@ Podfileにライブラリを追加し、下記を実行する。<br>
 pod install
 ```
 
-## 各種ライブラリの更新
+### 各種ライブラリの更新
 
 ```
 pod update
