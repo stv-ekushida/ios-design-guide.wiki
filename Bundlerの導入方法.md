@@ -1,9 +1,10 @@
-# Bundler
-## インストール
+# ①インストール
 
 ```
 sudo gem install bundler
 ```
+
+# ②設定
 
 ## 初期化
 
