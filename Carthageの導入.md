@@ -1,15 +1,15 @@
-# インストール
+## ①インストール
 ```
 brew install carthage
 ```
 
-# ビルド
+## ②ビルド
 ```
 carthage update --platform iOS
 ```
 
-# RunScriptの設定
+## ③RunScriptの設定
 /usr/local/bin/carthage copy-frameworks
 
-# InputFile
+## ④InputFile
 $(SRCROOT)/Carthage/Build/iOS/<ライブラリ名>
