@@ -1,4 +1,4 @@
-# carthage
+# Carthage
 ## インストール
 
 ```
