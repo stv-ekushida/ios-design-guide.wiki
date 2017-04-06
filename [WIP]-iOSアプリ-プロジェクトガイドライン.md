@@ -70,8 +70,7 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
 
 #### 1) Cocoa Pods
-
-なお、プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
+プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
 
 Cocoa Podsの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Cocoa-Pods%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
