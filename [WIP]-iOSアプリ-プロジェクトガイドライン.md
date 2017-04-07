@@ -284,8 +284,8 @@ Info.plist名は、下記のとおりとする。
 
 例） URLの向き先を変える場合の例
 
-```
-	var baseUrl: String {
+```swift:
+    var baseUrl: String {
         #if DEVELOPMENT
             return "https://dev-foo.bar.jp"
         #elseif STAGING
