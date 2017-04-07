@@ -3,10 +3,11 @@
 2. [ライブラリ](#section2)
 3. [アーキテクチャ](#section3)
 4. [コーディングスタイル](#section4)
-5. [セキュリティ](#section5)
-6. [ビルド](#section6)
-7. [解析](#section7)
-8. [ツール](#section8)
+5. [SwiftとObjective-Cの相互利用](#section5)
+6. [セキュリティ](#section6)
+7. [ビルド](#section7)
+8. [解析](#section8)
+9. [ツール](#section9)
 
 # <a name="section1"> 1.導入
 ## ⅰ.ヒューマンインタフェースガイドライン
@@ -201,7 +202,33 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 [・Swiftコーディング規約](https://github.com/SmartTechVentures/swift-style-guide)<br>
 [・Objective-C コーディング規約](https://github.com/SmartTechVentures/Objective-C-style-guide)
 
-# <a name="section5">5. セキュリティ
+# <a name="section5">5. SwiftとObjective-Cの相互利用
+
+## ⅰ. Swiftのプロジェクトの中でObjective-Cのクラスを利用する
+ブリッジヘッダファイルを作成し、ブリッジヘッダファイル内でObjective-Cのクラスをimportする。<br>
+例）　<プロジェクト名>-Bridging-Header.h
+
+```:<プロジェクト名>-Bridging-Header.h
+#import "SampleObjCObject.h"
+```
+
+## ⅱ. Objective-Cのプロジェクトの中でSwiftのクラスを利用する
+<プロジェクト名>-Swift.hをimportする。
+
+```objectivc:ViewController.m
+#import "Sample-Swift.h"
+```
+
+但し、利用できるクラスは、NSObjectのサブクラスであること。
+また、構造体は、アクセスできないため注意が必要。
+
+```
+final class SampleSwiftClass: NSObject  {
+    var name = ""
+}
+```
+
+# <a name="section6">6. セキュリティ
 
 ## ⅰ.データ・ストレージ
 ユーザ名や認証トークンなど、ユーザの個人情報を保存する場合は、<br>
@@ -227,7 +254,7 @@ cocoapods-keysを利用して、プロジェクト環境から切り出して管
 cocoapods-keysの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/cocoapods-keys%E3%81%AE%E5%B0%8E%E5%85%A5)を参照 <br>
 なお、.env ファイルを.gitignoreに追加しておくこと。
 
-# <a name="section6"> 6. ビルド
+# <a name="section7"> 7. ビルド
 
 ## ⅰ.スキーム
 スキームに推奨される命名規則は、MyApp[テスト環境]とする。
@@ -270,7 +297,7 @@ Info.plist名は、下記のとおりとする。
     }
 ```    
 
-# <a name="section7">7. 解析
+# <a name="section8">8. 解析
 
 ## ⅰ. クラッシュログ
 クラッシュログにアクセスするために、Fabric(Crashlytics)を利用すること。
@@ -283,7 +310,7 @@ Info.plist名は、下記のとおりとする。
 [・Google Analytics](https://www.google.com/intl/ja_jp/analytics/)<br>
 [・Firebase](https://firebase.google.com/?hl=ja)
 
-# <a name="section8">8. ツール
+# <a name="section9">9. ツール
 
 ## ⅰ. Charles
 https通信をキャプチャするツールです。<br>
