@@ -220,8 +220,9 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 ```
 
 但し、利用できるクラスは、NSObjectのサブクラスであること。<br>
-また、構造体は、アクセスできないため注意が必要。
+また、構造体は、アクセスできないため注意が必要。<br><br>
 
+例)
 ```
 final class SampleSwiftClass: NSObject  {
     var name = ""
