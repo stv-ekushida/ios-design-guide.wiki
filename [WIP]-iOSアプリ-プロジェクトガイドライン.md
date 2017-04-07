@@ -205,7 +205,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 # <a name="section5">5. SwiftとObjective-Cの相互利用
 
 ## ⅰ. Swiftのプロジェクトの中でObjective-Cのクラスを利用する
-ブリッジヘッダファイルを作成し、ブリッジヘッダファイル内でObjective-Cのクラスをimportする。<br>
+ブリッジヘッダファイルを作成し、Objective-Cのクラスをimportする。<br><br>
 例）　<プロジェクト名>-Bridging-Header.h
 
 ```:<プロジェクト名>-Bridging-Header.h
@@ -219,7 +219,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 #import "Sample-Swift.h"
 ```
 
-但し、利用できるクラスは、NSObjectのサブクラスであること。
+但し、利用できるクラスは、NSObjectのサブクラスであること。<br>
 また、構造体は、アクセスできないため注意が必要。
 
 ```
