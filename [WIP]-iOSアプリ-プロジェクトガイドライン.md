@@ -201,7 +201,9 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 ```:<プロジェクト名>-Bridging-Header.h
 #import "SampleObjCObject.h"
 ```
-※ XCodeのブリッジヘッダファイル作成ダイアログから作成した場合の設定方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8%E3%83%98%E3%83%83%E3%83%80%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+
+###  XCodeのブリッジヘッダファイル作成ダイアログから作成した場合
+設定方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8%E3%83%98%E3%83%83%E3%83%80%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90%E3%83%BB%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 
 ## ⅱ. Objective-Cのプロジェクトの中でSwiftのクラスを利用する
 <プロジェクト名>-Swift.hをimportする。
