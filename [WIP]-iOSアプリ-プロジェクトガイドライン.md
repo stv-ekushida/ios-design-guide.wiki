@@ -70,7 +70,7 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 #### 1) Cocoa Pods
 プロジェクトごとに CocoaPodsのバージョンを合わせる場合は、Bundlerを利用すること。
 
-Cocoa Podsの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Cocoa-Pods%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
+Cocoa Podsの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Bundler%E3%81%AE%E5%B0%8E%E5%85%A5)を参照
 
 Bundlerの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Bundler%E3%81%AE%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)を参照
 
@@ -102,7 +102,7 @@ MVCにより下記のようなディレクトリ構成を維持する。
 
 XCodeと実際のディレクトリ構成に差がでないように、<br>
 「synx」コマンドで同一ディレクトリ構成を保つ。<br>
-synxの導入は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/synx%E3%81%AE%E5%B0%8E%E5%85%A5)
+synxの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/synx%E3%81%AE%E5%B0%8E%E5%85%A5)
 
 ### ① ローカライゼーション
 ユーザが画面を通して目にする文字列は、`localizable.strings` に定義する。
