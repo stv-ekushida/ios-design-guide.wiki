@@ -31,7 +31,7 @@ AppleがiOSアプリ開発者向けに公開しているガイドラインに準
     ├─ SampleViewController.storyboard
 
 ```swift:SampleViewController.swift
-class SampleViewController: UIViewController {
+final class SampleViewController: UIViewController {
 
     // storyboard identifierは、クラス名と同名
     static var identifier: String {
