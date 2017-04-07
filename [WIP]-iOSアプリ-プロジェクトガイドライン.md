@@ -32,12 +32,9 @@ AppleがiOSアプリ開発者向けに公開しているガイドラインに準
 ```swift:SampleViewController.swift
 class SampleViewController: UIViewController {
 
-	    // storyboard identifierは、クラス名と同名
-	    static var identifier: String {
-	        get {
-	            return String(describing: self)
-	        }
-	    }
+    // storyboard identifierは、クラス名と同名
+    static var identifier: String {
+        return String(describing: self)
     }
 }
 ```
