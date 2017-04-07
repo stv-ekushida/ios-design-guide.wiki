@@ -216,7 +216,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 <プロジェクト名>-Swift.hをimportする。
 
 ```objectivc:ViewController.m
-#import "Sample-Swift.h"
+#import "ProjectName-Swift.h"
 ```
 
 但し、利用できるクラスは、NSObjectのサブクラスであること。<br>
