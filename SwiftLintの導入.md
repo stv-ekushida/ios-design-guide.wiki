@@ -1,5 +1,7 @@
 ## インストール
+```
 brew install swiftlint
+```
 
 ## Run Scriptに下記を設定する
 
@@ -10,3 +12,7 @@ else
   echo "SwiftLint does not exist, download from https://github.com/realm/SwiftLint"
 fi
 ```
+
+## ルールを設定する
+.swiftlint.ymlにルールを設定する
+
