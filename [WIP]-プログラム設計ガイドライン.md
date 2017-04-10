@@ -2,6 +2,7 @@
 [1. 導入](#section1)<br>
 [2. プログラム設計の範囲](#section2) <br>
 [3. 戦略的設計について](#section3)
+[4. アーキテクチャの選定](#section4)
 
 # <a name="section1"> 1. 導入
 設計を大別して下記の2つに分類する。
@@ -45,3 +46,28 @@
 |3.|協調クラス|そのクラスが責務を果たすために協調するクラス|
 
 なお、プログラム設計は正確であって、精密でなくてもよい。
+
+
+# <a name="section4"> 4. アーキテクチャの設定
+アーキテクチャの選定は、チーム規模やメンバーのスキルセットによって判断すること。
+
+## ⅰ.Model-View-Controller(MVC)
+Appleのアーキテクチャ(MVC)
+
+https://developer.apple.com/library/content/documentation/General/Conceptual/DevPedia-CocoaCore/MVC.html
+
+## ⅱ.Model-View-ViewModel(MVVM)
+https://www.objc.io/issues/13-architecture/mvvm/
+
+├─ Models
+├─ ViewModels
+├─ Views
+├─ Controllers 
+
+## ⅲ.The Clean Architecture
+http://blog.tai2.net/the_clean_architecture.html
+
+├─ Data
+├─ Domain
+├─ Presentation 
+├─ Util
