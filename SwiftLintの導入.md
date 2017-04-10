@@ -16,3 +16,5 @@ fi
 ## ルールを設定する
 .swiftlint.ymlにルールを設定する
 
+## Warningの意味
+http://qiita.com/KAGE_MIKU/items/80e6d905dc0059c342b3#weak_delegate
