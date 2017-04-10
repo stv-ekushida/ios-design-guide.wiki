@@ -43,7 +43,7 @@
     ///
     /// - Parameter parameter: ◯◯◯
     /// - Returns: ◯◯◯
-    func create(parameter: String) -> String{
+    func hoge(parameter: String) -> String{
         return ""
     }
 
