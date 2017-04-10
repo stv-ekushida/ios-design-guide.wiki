@@ -218,7 +218,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 
 ### 注意する点
 ・利用できるクラスは、NSObjectのサブクラスであること。<br>
-・構造体は、アクセスできないため注意が必要。<br><br>
+・構造体は、アクセスできないため注意が必要。<br>
 
 例)
 ```
@@ -226,6 +226,7 @@ final class SampleSwiftClass: NSObject  {
     var name = ""
 }
 ```
+その他のポイントは、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/Swift%E3%81%8B%E3%82%89%E5%88%A9%E7%94%A8%E3%81%97%E3%82%84%E3%81%99%E3%81%84%E3%82%88%E3%81%86%E3%81%ABObjective-C%E3%82%92%E6%9B%B8%E3%81%8F)
 
 # <a name="section6">6. セキュリティ
 
