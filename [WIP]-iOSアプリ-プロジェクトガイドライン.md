@@ -195,8 +195,7 @@ Apple の [Objective-C のためのコーディングガイドライン][cocoa-c
 静的解析ツールは、SwiftLintを利用する。<br>
 SwiftLintは、チーム内で可読性を維持する目的で導入します。<br><br>
 
-SwiftLintの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/SwiftLint%E3%81%AE%E5%B0%8E%E5%85%A5) <br><br>
-
+SwiftLintの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/SwiftLint%E3%81%AE%E5%B0%8E%E5%85%A5) <br>
 SwiftLintのルール(.swiftlint.yml)は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/SwiftLint%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%AB)
 
 # <a name="section5">5. SwiftとObjective-Cの相互利用
