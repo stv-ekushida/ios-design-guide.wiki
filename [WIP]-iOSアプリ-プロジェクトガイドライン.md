@@ -63,7 +63,15 @@ gitのコメントは、変更種別、変更内容および、Issue/Backlog番�
 |ファイル削除|Remove + [削除ファイル] + (Issue番号)|
 |リネーム|[以前の名前] to [現在の名前] + (Issue番号)|
 
-### ③ライブラリ管理
+### ③静的解析ツール
+静的解析ツールは、SwiftLintを利用する。<br>
+SwiftLintは、チーム内で可読性を維持する目的で導入します。<br><br>
+
+SwiftLintの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/SwiftLint%E3%81%AE%E5%B0%8E%E5%85%A5) <br><br>
+
+SwiftLintのルール(.swiftlint.yml)は、[こちら](https://github.com/stv-ekushida/ios-design-guide/wiki/SwiftLint%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%AB)
+
+### ④ライブラリ管理
 ライブラリは、Cocoa Podsまたは、Carthageを利用する。<br>
 どちらを利用するか、または共存するかは個別のプロジェクト方針に従う。
 
