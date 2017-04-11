@@ -1,11 +1,17 @@
 # .swiftlint.yml
 
 ```
+# 対象にするパス
 included:
   - <プロジェクト名>
   - <プロジェクト名>Tests
+
+# 対象から除外するパス
 excluded:
+  - Pods
   - Tests/SwiftLintFrameworkTests/Resources
+
+# 採用するopt-inルール
 opt_in_rules:
   - empty_count
   - file_header
@@ -13,7 +19,6 @@ opt_in_rules:
   - closure_spacing
   - overridden_super_call
   - redundant_nil_coalescing
-  - private_outlet
   - nimble_operator
   - attributes
   - operator_usage_whitespace
@@ -34,7 +39,19 @@ file_header:
                     \/\/  Created by .*? on \d{1,2}\/\d{1,2}\/\d{2}\.
                     \/\/  Copyright © \d{4} Realm\. All rights reserved\.
                     \/\/
+file_length: 600
 line_length: 120
 number_separator:
   minimum_length: 5
+variable_name_min_length:
+  - 3
+  - 2
+force_cast: error
+force_try: error
+
+# 無効にするルール
+disabled_rules:
+  - leading_whitespace
+  - trailing_whitespace
+  - file_header
 ```
