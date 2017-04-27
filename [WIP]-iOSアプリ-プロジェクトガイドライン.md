@@ -92,13 +92,14 @@ Carthageの導入方法は[こちら](https://github.com/stv-ekushida/ios-design
 ## ⅲ.プロジェクトの構成
 MVCにより下記のようなディレクトリ構成を維持する。
 
-    ├─ Models
-    ├─ Views
-    ├─ Controllers 
-    ├─ Utils
-    ├─ Helpers
-    ├─ Extensions
-    ├─ Others
+```
+    ├─ Models         // モデルを格納するディレクトリ
+    ├─ Views　　　　　　　　　　　　　　　　　　　　// ビューを格納するディレクトリ（UIViewから派生するサブクラス）
+    ├─ Controllers    // ビューコントローラを格納するディレクトリ (Storyboardを含む）
+    ├─ Helpers        // ヘルパーを格納するディレクトリ（複数のクラスから利用される共通のロジック）
+    ├─ Extensions     // エクステンションを格納するディレクトリ
+    ├─ Others         // 上記に含まれないクラスを格納するディレクトリ
+```
 
 XCodeと実際のディレクトリ構成に差がでないように、<br>
 「synx」コマンドで同一ディレクトリ構成を保つ。<br>
