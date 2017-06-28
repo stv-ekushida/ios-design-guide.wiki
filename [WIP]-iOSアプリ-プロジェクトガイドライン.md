@@ -119,6 +119,18 @@ synxの導入方法は、[こちら](https://github.com/stv-ekushida/ios-design-
 画像ファイルの追加・削除・修正を行ってもプロジェクトファイルは変更されないため、<br>
 gitでのコンフリクトを避けることができる。
 
+#### 画像のファイル名のネーミングについて
+画像のファイル名は、下記のとおりとする。
+
+・iPhone-<画面名>-<画像名>.png <br>
+・iPad-<画面名>-<画像名>.png <br><br>
+※なお、汎用的に使う画像は画面名をCommonとする。<br><br>
+
+例）<br>
+・iPhone-Top-SendButton@2x.png <br>
+・iPhone-Top-CancelButton@2x.png <br>
+・iPhone-Common-BackButton@2x.png
+
 # <a name="section2"> 2. ライブラリ
 ## ⅰ.AFNetworking / Alamofire
 ネットワークのライブラリは、AFNetworkingまたは、Alamofireを利用する。
