@@ -31,13 +31,6 @@ task :synx do
   sh 'synx', "#{PROJECT_NAME}.xcodeproj"
 end
 
-desc 'ライブラリ＆プロジェクトのクリーンビルド&オープン'
-task :setup do
-  sh "pod update"
-  sh "rake clean"
-  sh "rake open "
-end
-
 desc 'プロジェクトをクリーンビルド'
 task :clean do
   sh "xcodebuild -target #{PROJECT_NAME} clean"
@@ -47,5 +40,11 @@ desc 'Carthageのビルド'
 task :carthage do
   sh "carthage update --platform iOS"
 end
-```
 
+desc 'ライブラリ＆プロジェクトのクリーンビルド&オープン'
+task :setup do
+  sh "pod update"
+  sh "rake clean"
+  sh "rake open "
+end
+```
