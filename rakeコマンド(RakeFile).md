@@ -3,10 +3,10 @@ rake -T
 
 ```
 rake carthage  # Carthageのビルド
-rake clean     # プロジェクトをクリーンビルド＆オープン
+rake clean     # プロジェクトをクリーンビルド
 rake open      # XCodeを開く
 rake realm     # Realm Browserを開く
-rake setup     # ライブラリ＆プロジェクトのクリーンビルド&オープン
+rake setup     # Cocoa Pods Update ＆プロジェクトのクリーンビルド&オープン
 rake synx      # synxでディレクトリを整理する
 ```
 
@@ -41,7 +41,7 @@ task :carthage do
   sh "carthage update --platform iOS"
 end
 
-desc 'ライブラリ＆プロジェクトのクリーンビルド&オープン'
+desc 'Cocoa Pods Update ＆プロジェクトのクリーンビルド&オープン'
 task :setup do
   sh "pod update"
   sh "rake clean"
