@@ -2,14 +2,14 @@
 
 ## forkしてきたリポジトリをCloneする
 ```
-git clone <自分のリポジトリ名>
+git clone <forkしてきた自分のリポジトリ名>
 ```
-## オリジナルのリポジトリを設定する(upstream)
+## オリジナルリポジトリ(upstream)を設定する
 ```
 git remote add upstream <オリジナルのリポジトリ名>
 ```
 
-## オリジナルの変更を取り込む
+## オリジナル(upstream)の変更を取り込む
 ```
 git fetch upstream
 git merge upstreaem/develop  or git merge upstream/master
