@@ -38,7 +38,7 @@ task :setup do
   sh "rake open "
 end
 
-desc 'プロジェクトをクリーンビルド＆オープン'
+desc 'プロジェクトをクリーンビルド'
 task :clean do
   sh "xcodebuild -target #{PROJECT_NAME} clean"
 end
