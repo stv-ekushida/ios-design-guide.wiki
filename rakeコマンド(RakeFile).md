@@ -10,7 +10,9 @@ rake setup     # Cocoa Pods Update ＆プロジェクトのクリーンビルド
 rake synx      # synxでディレクトリを整理する
 ```
 
-# サンプルコード
+上記のコマンドをプロジェクト配下で実行する
+
+# RakeFile
 プロジェクト配下にRakeFileを作成する
 
 ```
