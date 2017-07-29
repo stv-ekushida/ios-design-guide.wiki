@@ -1,7 +1,7 @@
 ## ①インストール
 
 ```
-sudo gem install bundler
+sudo gem install bundler -n /usr/local/bin cocoapods
 ```
 
 ## ②設定
@@ -9,7 +9,6 @@ sudo gem install bundler
 ### 初期化
 
 ```
-cd  <プロジェクト名>.codeproj
 bundle init
 ```
 
