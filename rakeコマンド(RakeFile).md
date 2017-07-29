@@ -6,7 +6,7 @@ rake carthage  # Carthageのビルド
 rake clean     # プロジェクトをクリーンビルド
 rake open      # XCodeを開く
 rake realm     # Realm Browserを開く
-rake setup     # Cocoa Pods Update ＆プロジェクトのクリーンビルド&オープン
+rake setup     # プロジェクトのセットアップ
 rake synx      # synxでディレクトリを整理する
 ```
 
@@ -43,9 +43,10 @@ task :carthage do
   sh "carthage update --platform iOS"
 end
 
-desc 'Cocoa Pods Update ＆プロジェクトのクリーンビルド&オープン'
+desc 'プロジェクトのセットアップ'
 task :setup do
-  sh "pod update"
+  sh 'bundle install --path vendor/bundler'
+  sh 'bundle exec pod install'
   sh "rake clean"
   sh "rake open "
 end
