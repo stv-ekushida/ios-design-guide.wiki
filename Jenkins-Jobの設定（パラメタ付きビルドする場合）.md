@@ -44,4 +44,6 @@ Team IDは、iPhone Distribution: Eiji Kushida (UE5DCQPTRB)のUE5DCQPTRBの部�
 ## ④ビルド後の処理
 
 ### ■Uplodat To Deploygate
+https://deploygate.com/settingsよりAPI Keyとユーザ名を設定する
+
 <img width="500" alt="2017-08-20 10 47 01" src="https://user-images.githubusercontent.com/9479568/29491380-f2e1e9b6-8594-11e7-9e4d-69ef3a11ca15.png">
