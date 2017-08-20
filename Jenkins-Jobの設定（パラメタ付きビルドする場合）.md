@@ -28,7 +28,7 @@ Podfileがある場合は、pod installする
 
 ### ■XCode
 
-#### ・General build settings
+##### ・General build settings
 
 <img width="500" alt="2017-08-20 10 41 34" src="https://user-images.githubusercontent.com/9479568/29491351-31e359b6-8594-11e7-8e9f-0d26d76221ee.png">
 
@@ -37,7 +37,7 @@ Team IDは、iPhone Distribution: Eiji Kushida (UE5DCQPTRB)のUE5DCQPTRBの部�
 
 <img width="500" alt="jenkins-xcode2" src="https://user-images.githubusercontent.com/9479568/29491365-6f0578d8-8594-11e7-962f-59b3a3a20ccc.png">
 
-#### ・Advanced Xcode build options
+##### ・Advanced Xcode build options
 
 <img width="500" alt="jenkins-xcode3" src="https://user-images.githubusercontent.com/9479568/29491373-a4af5db4-8594-11e7-90f6-aaf020155c4d.png">
 
