@@ -33,6 +33,7 @@ Podfileがある場合は、pod installする
 <img width="500" alt="2017-08-20 10 41 34" src="https://user-images.githubusercontent.com/9479568/29491351-31e359b6-8594-11e7-8e9f-0d26d76221ee.png">
 
 ##### ・Code signing & OS X keychain options
+Team IDは、iPhone Distribution: Eiji Kushida (UE5DCQPTRB)のUE5DCQPTRBの部分
 
 <img width="500" alt="jenkins-xcode2" src="https://user-images.githubusercontent.com/9479568/29491365-6f0578d8-8594-11e7-962f-59b3a3a20ccc.png">
 
