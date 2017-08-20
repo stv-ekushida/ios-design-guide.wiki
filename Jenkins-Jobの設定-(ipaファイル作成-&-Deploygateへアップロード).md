@@ -47,3 +47,10 @@ Team IDは、iPhone Distribution: Eiji Kushida (UE5DCQPTRB)のUE5DCQPTRBの部�
 https://deploygate.com/settingsよりAPI Keyとユーザ名を設定する
 
 <img width="600" alt="2017-08-20 16 34 08" src="https://user-images.githubusercontent.com/9479568/29492901-81393a22-85c5-11e7-95ee-5dc8762fdafe.png">
+
+# その他
+## Xcodeの設定
+### Project の Schema の設定
+「Product」>「Schemes」>「Manage Schemes...」を選択し、Project の Scheme の Shared にチェックを入れてコミットしておく
+
+<img width="600" alt="2017-08-20 16 50 38" src="https://user-images.githubusercontent.com/9479568/29493015-c5ee674e-85c7-11e7-8b6c-23688e0d1e14.png">
