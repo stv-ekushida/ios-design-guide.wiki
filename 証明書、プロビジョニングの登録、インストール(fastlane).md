@@ -44,7 +44,7 @@
     App Identifier : [任意入力]
 ```
 
-# 証明書とプロビジョニングプロファイルの登録
+# 2.登録 (管理者）
 
 ## (1) Matchfileの作成
 
@@ -61,7 +61,7 @@
     Passphrase for Git Repo: [任意入力]
     Type passphrase again: [任意入力]
 ```
-# 証明書、プロビジョニングプロファイルのインストール
+# インストール（利用者）
 
 ```
 fastlane match development --readonly
