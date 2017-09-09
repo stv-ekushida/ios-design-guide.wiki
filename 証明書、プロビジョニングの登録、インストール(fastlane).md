@@ -15,27 +15,27 @@
 
 # 1.fastlaneのインストール
 
-## (1) Gemfileの作成
+## (1)　Gemfileの作成
 
 ```
     bundle init
 ```
 
-## (2) Gem fileを編集する
+## (2)　Gem fileを編集する
 
 ```
     source 'https://rubygems.org'
     gem 'fastlane'
 ```
 
-## (3) Bundle Install
+## (3)　Bundle Install
 
 ```
     sudo gem install bundler
     sudo bundle install
 ```
 
-## (4) fastlane 初期化
+## (4)　fastlane 初期化
 
 ```
     bundle exec fastlane init
@@ -46,7 +46,7 @@
 
 # 2.登録 (管理者）
 
-## (1) Matchfileの作成
+## (1)　Matchfileの作成
 
 ```
     git_url "任意入力"
