@@ -92,7 +92,7 @@ http://blog.tai2.net/the_clean_architecture.html
 アーキテクチャの選定後、下位レイヤーから順に設計していくこと。<br>
 
 例）MVCを採用した場合<br>
-Molde　→ ViewController → Viewの順で設計を進める。　<br><br>
+Model　→ ViewController → Viewの順で設計を進める。　<br><br>
 
 複数のクラスと協調するクラスを作成または、変更を加える場合は、<br>
 担当者間でコミニュケーションをとること。<br>
