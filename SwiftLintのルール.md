@@ -67,8 +67,8 @@ swiftlint rules
 |array_init | | |
 |attributes | | |
 |block_based_kvo | | |
-|class_delegate_protocol|Protcolはweakで保持される可能性があるため、class-onlyなProtocolにする | |
-|closing_brace | | |
+|class_delegate_protocol|Protcolはweakで保持される可能性があるため、class-onlyなProtocolにすべき |◯|
+|closing_brace |}の後に)が続く場合，間に空白があるべきでない| |
 |closure_end_indentation  | | |
 |closure_parameter_position | | |
 |closure_spacing  | | |
