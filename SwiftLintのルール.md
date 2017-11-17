@@ -123,7 +123,7 @@ swiftlint rules
 |multiline_arguments    | | |
 |multiline_parameters   | | |
 |multiple_closures_with_trailing_closure | | |
-|nesting　ネスト型は深くても1レベルの深さまで，その他の文は深くても5レベルの深さまでのネストに留めるべき| |
+|nesting　| ネスト型は深くても1レベルの深さまで，その他の文は深くても5レベルの深さまでのネストに留めるべき| |
 |nimble_operator | | |
 |no_extension_access_modifier  | | |
 |no_grouping_extension | | |
