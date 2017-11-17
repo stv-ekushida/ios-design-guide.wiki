@@ -70,65 +70,65 @@ swiftlint rules
 |class_delegate_protocol|Protcolはweakで保持される可能性があるため、class-onlyなProtocolにすべき |◯|
 |closing_brace |}の後に)が続く場合，間に空白があるべきでない| |
 |closure_end_indentation  | | |
-|closure_parameter_position | | |
-|closure_spacing  | | |
-|colon | | |
-|comma | | |
-|compiler_protocol_init      | | |
-|conditional_returns_on_newline  | | |
+|closure_parameter_position |クロージャの引数リストはクロージャの始まり{と同じ行にあるべき．| |
+|closure_spacing  |クロージャ内の式はカッコの間に1つのスペースがあるべき| |
+|colon |:は変数名の直後に書き，型名はその後に1スペース開けて書くべき| |
+|comma |,の前にはスペースを入れず，,の後には1つのスペースを入れるべき| |
+|compiler_protocol_init |リテラルを直接書き並べて初期化するタイプのinitializerは直接呼び出すべきではない| |
+|conditional_returns_on_newline |条件文は始まった行の次の行でreturnするべき|◯|
 |contains_over_first_not_nil  | | |
-|control_statement | | |
+|control_statement |if等の制御文の条件式部分は( )で囲むべきでない|◯|
 |custom_rules | | |
-|cyclomatic_complexity    | | |
+|cyclomatic_complexity　|関数内の複雑性(ネストの深いifやifの連続)はさけるべき| |
 |discarded_notification_center_observer   | | |
-|discouraged_direct_init  | | |
-|dynamic_inline  | | |
-|empty_count | | |
-|empty_enum_arguments | | |
-|empty_parameters  | | |
-|empty_parentheses_with_trailing_closure | | |
+|discouraged_direct_init  |NotificationCenter.addObserver(forName:object:queue:using:)で追加されたobserverは後で除去できるように変数に格納して保持するべき| |
+|dynamic_inline  |@inline指定とdynamicを同時に使うべきでない| |
+|empty_count |要素が何もないことを確認する際はcount == 0よりもisEmptyを用いるべき|◯|
+|empty_enum_arguments |末尾クロージャを使用するときはメソッド名の後に引数のない空の()は書くべきでない|◯|
+|empty_parameters |関数の引数がない時，Void ->でなく() ->を用いるべき| |
+|empty_parentheses_with_trailing_closure |末尾クロージャを使用するときはメソッド名の後に引数のない空の()は書くべきでない|◯|
 |explicit_enum_raw_value | | |
-|explicit_init  | | |
+|explicit_init  |明示的な.init()メソッドの呼び出しは避けるべき| |
 |explicit_top_level_acl | | |
 |explicit_type_interface   | | |
 |extension_access_modifier | | |
 |fallthrough | | |
 |fatal_error_message     | | |
-|file_header | | |
-|file_length  | | |
-|first_where | | |
-|for_where  | | |
-|force_cast | | |
-|force_try | | |
-|force_unwrapping | | |
-|function_body_length  | | |
-|function_parameter_count | | |
-|generic_type_name     | | |
-|identifier_name  | | |
-|implicit_getter   | | |
+|file_header |各ファイルは一貫性のあるヘッダコメントを持つべき|◯|
+|file_length  |ファイルの行数は多くなりすぎないようにすべき|◯|
+|first_where |.filter { }.firstよりも.first(where:)を用いべき| |
+|for_where  |for文において，その内部でifによる値チェック処理しかしないのであればwhere句を使用すべき|◯|
+|force_cast |強制キャスト(as!)は避けるべき|◯|
+|force_try |try!の使用は避けるべき|◯|
+|force_unwrapping |強制アンラップは避けるべき|◯|
+|function_body_length  |関数の行数は長くすべきでない(41行以上)|◯|
+|function_parameter_count |関数の引数は少なくすべき(6個以内）| |
+|generic_type_name　|ジェネリクスの型名は大文字のアルファベットから初めて，英数字のみを含み，かつ1〜20文字の長さにするべき| |
+|identifier_name  |変数名等の識別子は小文字で始まるか全て大文字の英数字だけで構成させるべき| |
+|implicit_getter   |read-onlyな計算プロパティはgetキーワードを書くべきでない|◯|
 |implicit_return  | | |
 |implicitly_unwrapped_optional  | | |
 |is_disjoint   | | |
 |joined_default_parameter  | | |
-|large_tuple   | | |
-|leading_whitespace     | | |
+|large_tuple   |タプルのメンバは少なめにすべき| |
+|leading_whitespace |ファイルの先頭に空白類文字を含むべきでない|◯|
 |legacy_cggeometry_functions | | |
 |legacy_constant | | |
 |legacy_constructor | | |
 |legacy_nsgeometry_functions  | | |
 |let_var_whitespace  | | |
-|line_length  | | |
+|line_length  |1行における文字数は多くなりすぎないようにすべき| |
 |literal_expression_end_indentation | | |
-|mark   | | |
+|mark　|MARKコメントは正しいフォーマットで書くべき|◯|
 |multiline_arguments    | | |
 |multiline_parameters   | | |
 |multiple_closures_with_trailing_closure | | |
-|nesting     | | |
+|nesting　ネスト型は深くても1レベルの深さまで，その他の文は深くても5レベルの深さまでのネストに留めるべき| |
 |nimble_operator | | |
 |no_extension_access_modifier  | | |
 |no_grouping_extension | | |
-|notification_center_detachment | | |
-|number_separator     | | |
+|notification_center_detachment |NSNotificationCenterに登録したobserverはクラスのdeinit内で除去するべき|◯|
+|number_separator     |大きな数値を書く際はセパレータ(1_000_000 みたいな)を書くべき| |
 |object_literal  | | |
 |opening_brace | | |
 |operator_usage_whitespace | | |
