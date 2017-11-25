@@ -94,7 +94,7 @@ swiftlint rules
 |extension_access_modifier | | |
 |fallthrough | | |
 |fatal_error_message     | | |
-|file_header |各ファイルは一貫性のあるヘッダコメントを持つべき|◯|
+|file_header |各ファイルは一貫性のあるヘッダコメントを持つべき| |
 |file_length  |ファイルの行数は多くなりすぎないようにすべき|◯|
 |first_where |.filter { }.firstよりも.first(where:)を用いべき| |
 |for_where  |for文において，その内部でifによる値チェック処理しかしないのであればwhere句を使用すべき|◯|
