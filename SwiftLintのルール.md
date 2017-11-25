@@ -106,7 +106,7 @@ swiftlint rules
 |generic_type_name　|ジェネリクスの型名は大文字のアルファベットから初めて，英数字のみを含み，かつ1〜20文字の長さにするべき| |
 |identifier_name  |変数名等の識別子は小文字で始まるか全て大文字の英数字だけで構成させるべき| |
 |implicit_getter   |read-onlyな計算プロパティはgetキーワードを書くべきでない|◯|
-|implicit_return  | | |
+|implicit_return  | |○|
 |implicitly_unwrapped_optional  | | |
 |is_disjoint   | | |
 |joined_default_parameter  | | |
