@@ -46,7 +46,7 @@ swiftformat --rules
 |fileHeader | XCodeが自動生成したコメントの置換または、削除できる |
 |hoistPatternLet | |	
 |indent	|インデントを調整する（タブまたは、空白）
-|linebreakAtEndOfFile	ファイルの最終行が空行にする
+|linebreakAtEndOfFile | ファイルの最終行が空行にする |
 |linebreaks | |
 |numberFormatting	 | |
 |ranges	 | |
