@@ -3,8 +3,8 @@
 ```
 # 対象にするパス
 included:
-  - <プロジェクト名>
-  - <プロジェクト名>Tests
+  - <Project Name>
+  - <Project Name>Tests
 
 # 対象から除外するパス
 excluded:
@@ -13,32 +13,46 @@ excluded:
 
 # 採用するopt-inルール
 opt_in_rules:
-  - empty_count
-  - file_header
-  - explicit_init
-  - closure_spacing
-  - overridden_super_call
-  - redundant_nil_coalescing
-  - nimble_operator
-  - attributes
-  - operator_usage_whitespace
   - closure_end_indentation
-  - first_where
-  - sorted_imports
-  - object_literal
-  - number_separator
-  - prohibited_super_call
+  - closure_spacing
+  - conditional_returns_on_newline
+  - contains_over_first_not_nil
+  - empty_count
+  - explicit_init
   - fatal_error_message
+  - file_header
+  - first_where
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - object_literal
+  - operator_usage_whitespace
+  - overridden_super_call
+  - private_outlet
+  - redundant_nil_coalescing
+  - sorted_imports
+  - switch_case_on_newline
+  - unneeded_parentheses_in_closure_argument
+  - vertical_parameter_alignment_on_call
 
 file_header:
   required_pattern: |
                     \/\/
-                    \/\/  .*?\.swift
-                    \/\/  SwiftLint
+                    \/\/  .*\.swift
+                    \/\/  .*?
                     \/\/
-                    \/\/  Created by .*? on \d{1,2}\/\d{1,2}\/\d{2}\.
-                    \/\/  Copyright © \d{4} Realm\. All rights reserved\.
+                    \/\/  Created by .*? on \d{1,4}\/\d{1,2}\/\d{1,2}\.
+                    \/\/  Copyright © \d{4}.*? .*?\. All rights reserved\.
                     \/\/
+
+# ファイルヘッダのサンプル
+#                    //
+#                    //  AppDelegate.swift
+#                    //  DemoApp
+#                    //
+#                    //  Created by OkuderaYuki on 2017/12/30.
+#                    //  Copyright © 2017年 OkuderaYuki. All rights reserved.
+#                    //
+
 file_length: 600
 line_length: 120
 number_separator:
@@ -53,7 +67,6 @@ force_try: error
 disabled_rules:
   - leading_whitespace
   - trailing_whitespace
-  - file_header
 ```
 
 ### ルールの一覧
