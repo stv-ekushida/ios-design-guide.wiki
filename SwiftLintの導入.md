@@ -4,6 +4,7 @@ brew install swiftlint
 ```
 
 ## Run Scriptに下記を設定する
+TARGETS > Build Phases > + > New Run Script Phase
 
 ```
 if which swiftlint >/dev/null; then
