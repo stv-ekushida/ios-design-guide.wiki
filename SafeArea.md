@@ -1,0 +1,1 @@
+https://useyourloaf.com/blog/supporting-iphone-x/
